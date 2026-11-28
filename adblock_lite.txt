@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-11-28 15:02:29(GMT+8)
-! Total count: 39702
+! Version: 2026-11-29 00:43:39(GMT+8)
+! Total count: 39709
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -13651,6 +13651,8 @@ motorsport.com#$#event-override message rewrite /_as_res/ data /_as_req$/ _as_re
 motorsport.com#$#json-override isActive false applyRatio
 motorsport.com#$#json-override isActive false eventSampleRatio
 motortrend.com#$#hide-if-matches-xpath './/div[contains(@id,"ad-id-curated_abovenavad")][@data-ad="true"]/parent::div[contains(@class,"cls-helper")][1]'
+mousetester.cn##.promos
+mousetester.cn##.sb
 mov2day.*#$#abort-on-property-read LieDetector; abort-on-property-read window.open; abort-current-inline-script String.fromCharCode 2147483647
 mover.uz###oframeplayer > [class][style^="display: block"]
 movie-locations.com#$#abort-on-property-write YXNfZXNzZW50aWFsbW92aWUtbG9jYXRpb25zLmNvbQ; abort-on-property-write YXNfZXNzZW50aWFsd3d3Lm1vdmllLWxvY2F0aW9ucy5jb20
@@ -20468,6 +20470,7 @@ zzzyk.com###Tinfo
 ||7s7bvoungt.com^
 ||7s8z7w24u.com^
 ||7scs.com/Public/img/list-
+||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
@@ -21995,6 +21998,7 @@ zzzyk.com###Tinfo
 ||awarealley.com^
 ||awcecrod.com^
 ||awdc6.com^
+||awej1m7rwu.com^
 ||awesomeoval.me^
 ||awifi.cn^$3p
 ||awiudbyqbpo.com^
@@ -25782,6 +25786,7 @@ zzzyk.com###Tinfo
 ||eoyqzzk.cn^
 ||epaes.com.cn^
 ||epalepnn55.com^
+||epfbzwz7ni.com^
 ||ephothuwi.com^
 ||epicgameshubham.com^
 ||epicoldschool.com^
@@ -33512,6 +33517,7 @@ zzzyk.com###Tinfo
 ||qixingquan.com/partner/
 ||qixingquan.com/qxq-images/dawangka.png
 ||qixingquan.com/qxq-images/js/qxq_t.js
+||qixw9yf7wy.com^
 ||qiydigatu.com^
 ||qiyeb.iaskbus.com^
 ||qiyegongqiu1.qiyegongqiu.com^
@@ -34606,6 +34612,7 @@ zzzyk.com###Tinfo
 ||sdo.com/static/image/mkads/
 ||sdqoi2d.com^
 ||sdtsad.com^
+||sdveio8xk2.com^
 ||sdvfvgj.cn^
 ||sdvsv.com^
 ||sdzbcg.com/images/sdfhyl
