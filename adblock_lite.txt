@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-11-29 00:43:39(GMT+8)
-! Total count: 39709
+! Version: 2026-11-29 14:33:17(GMT+8)
+! Total count: 39717
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -16839,6 +16839,7 @@ tieba.baidu.com##.tbui_fbar_down.tbui_aside_fbar_button
 tieba.baidu.com##.tbui_slideshow_slide
 tieba.baidu.com##.top-guide-wrap.top-guide
 tieba.baidu.com##.top_toutu_admarks
+tieba.baidu.com##.wake-app-btn
 tieba.baidu.com##.ylh-ad-container
 tieba.baidu.com##.ylh-ad-wrap
 tieba.baidu.com##DIV[id^='aside-ad']
@@ -20447,6 +20448,7 @@ zzzyk.com###Tinfo
 ||7kjiiu.cn^
 ||7klc3u75r.com^
 ||7kqn7qz4g4.com^
+||7kyqz7yew.com^
 ||7lavkpncj.com^
 ||7li0ohd.com^
 ||7magjd84rd.com^
@@ -20682,6 +20684,7 @@ zzzyk.com###Tinfo
 ||9527yy.com/js/data2.js
 ||9553.com/otherhtml/
 ||95590.org/v1.
+||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
 ||9613gwqee.com^
@@ -20932,6 +20935,7 @@ zzzyk.com###Tinfo
 ||a8wqu3fbmk.com^
 ||a962m.xyz^
 ||a9able.com^
+||a9i8pbrx1.com^
 ||aa.gushiwen.org^
 ||aa.xiangxiangmf.com^
 ||aa2hzrmu9.com^
@@ -31420,6 +31424,7 @@ zzzyk.com###Tinfo
 ||mm111.net/api.php?mod=ad&
 ||mm28j.com^
 ||mm387.com/images/*.gif
+||mmawgksv3.com^
 ||mmcegkfrue.xyz^
 ||mmead.xyz^
 ||mmevt.icu^
@@ -32612,6 +32617,7 @@ zzzyk.com###Tinfo
 ||p78vz5tcho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
+||p8v8ww8rs.com^
 ||p99c3kwxg.com^
 ||pa4u6c6lqv.com^
 ||page-kit.io/sdk.js$script,rewrite=abp-resource:blank-js,domain=bloxd.io|murlok.io
@@ -32809,6 +32815,7 @@ zzzyk.com###Tinfo
 ||perlmaven.com/img/*0x2
 ||perlmaven.com/img/sticker-you.jpg
 ||permissible67.com^
+||permutation63.com^
 ||perprigidly.com^
 ||persinners.com^
 ||peryuck.com^
@@ -36165,6 +36172,7 @@ zzzyk.com###Tinfo
 ||tianyaui.com/global/dashang/vip_seat/js/ds_vip_seat.js
 ||tianyuewangluo.top^
 ||tibiaescourer.com^
+||tibjwishrj.icu^
 ||ticketaunt.com^
 ||ticketjolly.com^
 ||ticketssponge.com^
