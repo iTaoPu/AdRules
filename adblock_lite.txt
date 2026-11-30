@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-11-30 00:50:29(GMT+8)
-! Total count: 39721
+! Version: 2026-11-30 15:14:23(GMT+8)
+! Total count: 39727
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20088,6 +20088,7 @@ zzzyk.com###Tinfo
 ||58file.com/down/xyk.
 ||58jingxuan.top/115
 ||58jingxuan.top/dhbioperhbvoprwm
+||58nr3b795t.com^
 ||58tg.com^$3p
 ||591520.xyz^
 ||591hx.com/images/0000.jpg
@@ -25466,6 +25467,7 @@ zzzyk.com###Tinfo
 ||e81j0an3d.com^
 ||e90m7tos2.com^
 ||e9377f.com^$redirect=noop-0.1s.mp3,domain=eastday.com,media
+||e9569c4ylc.com^
 ||e95da74cd9.*.js^$domain=animefenix.tv
 ||e9zrvermi.com^
 ||ea3w.com/pv.js
@@ -28881,6 +28883,7 @@ zzzyk.com###Tinfo
 ||inhe.net/Uploadfiles/inhegg2016/
 ||ininav.com/sites/default/files/js/js
 ||iniquegearbox.com^
+||injsbwqug6.com^
 ||injusticebakery.com^
 ||inkuae.com^
 ||inlishui.com/index.php?m=poster&
@@ -32438,6 +32441,7 @@ zzzyk.com###Tinfo
 ||operation67.com^
 ||operationchicken.com^
 ||operationnail.com^
+||operator65.com^
 ||operetta17.com^
 ||opev2lhm7h.com^
 ||opg4g472vl.com^
@@ -33813,6 +33817,7 @@ zzzyk.com###Tinfo
 ||r30vhf31sv.com^
 ||r36ku.site^
 ||r3nvrr4uzh.com^
+||r3qyp7j9t4.com^
 ||r3sub.com/images/aaa^
 ||r3sub.com/nb/
 ||r3sub.com/posters/00698128.jpg
@@ -34058,6 +34063,7 @@ zzzyk.com###Tinfo
 ||rf10b9mq8.com^
 ||rf23ecvf4.com^
 ||rf7wv5iip.com^
+||rfi50ystf0.com^
 ||rfidworld.com.cn/Notice/Home
 ||rfidworld.com.cn/js/RFID.js
 ||rfidworld.com.cn/js/RFIDExec.js
