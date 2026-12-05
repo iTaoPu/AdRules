@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-05 07:04:20(GMT+8)
-! Total count: 40385
+! Version: 2026-12-05 14:53:25(GMT+8)
+! Total count: 40380
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -2737,7 +2737,6 @@ $websocket,domain=wap.yushuwu.cloud
 /sxgg/13
 /tanad.js
 /tanchuan.htm$popup,3p
-/tb/_/video_frs_head_
 /tb/img/hg/hg.gif?
 /template/*/adm/*
 /template/*/ads/*
@@ -2943,16 +2942,6 @@ $websocket,domain=wap.yushuwu.cloud
 10jqka.com.cn,hepan.com##.onead
 10tv.com,12news.com,13newsnow.com,13wmaz.com,arcwestmichigan.com,cbs19.tv,dailypassport.com,guideauto.com,historyfacts.com,kagstv.com,kare11.com,kcentv.com,khou.com,kiiitv.com,kvue.com,localmemphis.com,mediaite.com,myfoxzone.com,nbcsports.com,nightlife.ca,quizdaily.com,rocketcitynow.com,telemundoaustin.com,thv11.com,tonbarbier.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,wkyc.com,wltx.com,wnep.com,worddaily.com,wordgenius.com,wqad.com,wwltv.com,addictinggames.com,danslescoulisses.com,convertcase.net,hayertv.com,the-independent.com,theweathernetwork.com,nj.com,wusa9.com,11alive.com,9news.com,kgw.com#$#replace-fetch-response '/^{"[/][0-9]+[/][^]*/' '' '"html",'
 1111.baidu.com,bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com#$#abort-on-property-read Object.prototype.loadImage
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###forum_recommend
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_bg
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_contianer
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###video_aside
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.bonus_forum_aside
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJ.umoney-promotion-dialog
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJmodal
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.thread_recommend
-1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.topic_list_box
 112ua.tv,cikavosti.com,dialogs.org.ua,fakty.ua,gorodkiev.com.ua,informator.ua,kriminal.tv,newsoneua.tv,pingvin.pro,technoportal.com.ua,uanews.org.ua,versii.if.ua,volynpost.com#$#abort-on-property-read weekCallbacks
 114la.com###Gamepng
 114la.com###dlAD1
@@ -6986,7 +6975,6 @@ baidu.com##.bannerdown
 baidu.com##.barea-ad
 baidu.com##.bd-aside-ad
 baidu.com##.bds-list-ads
-baidu.com##.bottom-guide
 baidu.com##.bottom-right-dsp-ad-wrap
 baidu.com##.brand-entry
 baidu.com##.businessvip-wrapper
@@ -14085,6 +14073,7 @@ news.qq.com##.download-content
 news.qq.com##.godown.qqcom_fb-item
 news.qq.com##.qqcom-modal-mask
 news.qq.com##.slider-list.swiper-horizontal.swiper-initialized.swiper
+news.qq.com##.swiper[aria-label="趣玩卡片切换"]
 news.qq.com##.time > a[style="position: absolute;top: -8px;left: 296px;"]
 news.qq.com##div[dt-params="e_type=download_banner"]
 news.qq.com##div[id="download-btn-wrapid"]
@@ -19790,6 +19779,7 @@ zzzyk.com###Tinfo
 ||3f1l3f80xm.com^
 ||3f6e7oacgi.com^
 ||3fcu1sqox2.com^
+||3fqhf6ti2.com^
 ||3g.cn/baidualading/
 ||3g.cn/index.php?s=Index/adv&
 ||3g.qq.com/lview?
@@ -22063,6 +22053,7 @@ zzzyk.com###Tinfo
 ||attractionbanana.com^
 ||attractivecap.com^
 ||attuneuvito.com^
+||atuxgizstgpwkl.com^
 ||aty.sohu.com/v?
 ||aty.sohu.com^
 ||atyun.com/wp-content/themes/xmag/js/ad.js
@@ -22564,7 +22555,6 @@ zzzyk.com###Tinfo
 ||bdstatic.com/searchbox/icms/searchbox/img/*.jpg
 ||bdstatic.com/static/article/widget/left-promo/
 ||bdstatic.com/static/searchresult/widget/pageDisorderTip/
-||bdstatic.com/tb/img/icon_coo_operation_
 ||bdstatic.com^*/QSURrcmRKV.js
 ||bdstatic.com^*/container/module/bottombanner/
 ||bdstatic.com^*/fullpage-pop/
@@ -22934,6 +22924,7 @@ zzzyk.com###Tinfo
 ||bolecdn.com/button/txt.js
 ||boltedacyetic.cfd^
 ||boluomao1.com/public/
+||bon.qq.com/bon
 ||bonbonme.com/js/g1313166/
 ||bonehead49.top^
 ||bonjourands.com^
@@ -29014,6 +29005,7 @@ zzzyk.com###Tinfo
 ||igamepark.biz/ads_output.php
 ||igetnaughty.com^
 ||igexin.com^
+||igidx20u6.com^
 ||ignoresfahlerz.com^
 ||ignslkgs.com^
 ||ignulsniy.com^
@@ -29769,6 +29761,7 @@ zzzyk.com###Tinfo
 ||jiumai88.com^
 ||jiuyuntian3.cn^
 ||jixgkxfhfp.icu^
+||jixgylusaz.icu^
 ||jixmlx.xyz^
 ||jiyingdm.com/js/loadingshow.html
 ||jiz4pa4hu.com^
@@ -36430,6 +36423,7 @@ zzzyk.com###Tinfo
 ||t23o.cn^
 ||t28goe.cn^
 ||t298jlqqf.com^
+||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
 ||t2zfyxjj.icu^
@@ -37110,6 +37104,7 @@ zzzyk.com###Tinfo
 ||trognoi.com^
 ||trombone48.com^
 ||tropicalpal.com^
+||trouble54.com^
 ||troubleshade.com^
 ||troutshyp.com^
 ||trouupjeu.com^
