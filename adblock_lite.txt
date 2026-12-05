@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-05 14:53:25(GMT+8)
-! Total count: 40380
+! Version: 2026-12-06 00:55:52(GMT+8)
+! Total count: 40385
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19808,6 +19808,7 @@ zzzyk.com###Tinfo
 ||3lbqpzrlmz.com^
 ||3llzzztmz.com^
 ||3lxk4afsb.com^
+||3n8jw0lox.com^
 ||3nopvvhju5.com^
 ||3o6a7kbcwo.com^
 ||3p8801.co^
@@ -20530,6 +20531,7 @@ zzzyk.com###Tinfo
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
+||7v53dxikm.com^
 ||7w7kditsz.com^
 ||7wzx9.com/tbad.
 ||7x7n.com/static/image/888.jpg
@@ -25271,6 +25273,7 @@ zzzyk.com###Tinfo
 ||djljz.cn/Plugins/Template/XJLY/js/app.
 ||djname.info^
 ||djs.baomihua.com^
+||djtrwjhlz.com^
 ||djv99sxoqpv11.cloudfront.net^
 ||djx3um1my.com^
 ||dk4ywix.com^
@@ -27106,6 +27109,7 @@ zzzyk.com###Tinfo
 ||g4d2cox74f.com^
 ||g4dgp989f.com^
 ||g4z8712756.com^
+||g5by4yd5y.com^
 ||g5xu1dslr6.com^
 ||g64njjhyh.com^
 ||g66ryy88z.com^
@@ -31239,6 +31243,7 @@ zzzyk.com###Tinfo
 ||lxbndh.xyz^
 ||lxg8s.xyz^
 ||lxksalary.com^
+||lxrc3jul4.com^
 ||lxrjekw.com^
 ||lxting.com^
 ||lyajuchnb.com^
