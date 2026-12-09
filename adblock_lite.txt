@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-08 18:26:19(GMT+8)
-! Total count: 40526
+! Version: 2026-12-09 09:44:29(GMT+8)
+! Total count: 40545
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -15200,6 +15200,8 @@ privatestream.tv###timer3
 pro-ddl.ws###cboxOverlay + #colorbox + #fb-root + * + * + .fixe
 proboards.com,freeforums.net,boards.net###support-message
 probuildstats.com#$#override-property-read callPhantom noopFunc
+producthunt.com##div[style*="cursor:pointer"]:has(> img[style*="aspect-ratio:5 / 1"])
+producthunt.com#$#hide-if-contains /^Promoted$/ 'section[data-container], div[style*="cursor"]' 'span, div.text-xs'
 producthunt.com#$#hide-if-contains /^Promoted$/ 'section[data-container], div[style*="cursor"]' span
 proewildfire.cn##.comiis_nav ~ a
 professorweb.ru###submain > div[class^="a"][style]
@@ -20417,6 +20419,7 @@ zzzyk.com###Tinfo
 ||6vspt720xf.com^
 ||6w4ix4bxz1.com^
 ||6x0gmnmz4.com^
+||6xegvp2jai.com^
 ||6xu7at70ok.com^
 ||6y10di5jko.com^
 ||6yfcuuw.com^
@@ -20822,6 +20825,7 @@ zzzyk.com###Tinfo
 ||9ep0z3su1e.com^
 ||9eys3zjja.com^
 ||9ez.me/embd.php?type=
+||9f0v3lpzag.com^
 ||9fcoh811c.com^
 ||9fgh98k.com^
 ||9fum.ifeng.com^
@@ -23500,6 +23504,10 @@ zzzyk.com###Tinfo
 ||caringcoyote.com^
 ||caringdonut.com^
 ||caringfinch.com^
+||caringhill.biz^
+||caringhill.info^
+||caringhill.org^
+||caringhill.pro^
 ||caringmango.pro^
 ||caringmink.com^
 ||caringsnow.com^
@@ -25929,6 +25937,8 @@ zzzyk.com###Tinfo
 ||effervescentcoral.com^
 ||effervescentvista.com^
 ||effic.pro^
+||efficientbelt.biz^
+||efficientbelt.pro^
 ||efficientbook.biz^
 ||efficientdenim.com^
 ||efficientfrog.com^
@@ -26468,6 +26478,7 @@ zzzyk.com###Tinfo
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
 ||fabulousbrook.biz^
+||fabulouscandle.com^
 ||fabulouscitrus.biz^
 ||fabulousclover.com^
 ||fabulouskoala.com^
@@ -27636,6 +27647,7 @@ zzzyk.com###Tinfo
 ||goodieracer.com^
 ||goods.tudou.com/api?
 ||goodto.com^$csp=script-src-attr 'none'
+||goodyarn.biz^
 ||google-analytics.com$third-party
 ||google-analytics.com/analytics.js
 ||googleads.g.doubleclick.net/pagead/ads$subdocument,redirect=noop.html,domain=rjno1.com,important
@@ -27702,6 +27714,7 @@ zzzyk.com###Tinfo
 ||gralqithd.com^
 ||granbbkzs3.com^
 ||grandband.biz^
+||grandband.pro^
 ||grandbook.pro^
 ||grandcomms.cn^
 ||grandfatherguitar.com^
@@ -35272,6 +35285,7 @@ zzzyk.com###Tinfo
 ||sdzbcg.com/images/sdfhyl
 ||sdzhongke.cn^
 ||sealine.youku.com^
+||sealotus.info^
 ||sealtravels.com^
 ||seamlesssalon.com^
 ||seamylygeum.com^
@@ -35772,6 +35786,7 @@ zzzyk.com###Tinfo
 ||smoggystation.com^
 ||smokedolives.com^
 ||smokestallyho.com^
+||smoothalmond.biz^
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
@@ -36556,6 +36571,7 @@ zzzyk.com###Tinfo
 ||t2at47l6r.com^
 ||t2f3pqd40.com^
 ||t2q0gv7zjg.com^
+||t2yaew3kt1.com^
 ||t2zfyxjj.icu^
 ||t3.com^$csp=script-src-attr 'none'
 ||t33ng.com^
@@ -37086,6 +37102,8 @@ zzzyk.com###Tinfo
 ||tongji.xinmin.cn^
 ||tongjiniao.com^
 ||tongjiniao.com^$third-party
+||tongquet.com/f.
+||tongquet.com/t/b.
 ||tonnn.com/promotion2/*.js
 ||tontineepulis.com^
 ||tonxzq.com^
@@ -38362,6 +38380,7 @@ zzzyk.com###Tinfo
 ||wake-up-neo.com/bnet/
 ||walkingdrunkard.com^
 ||wallabyhusky.com^
+||walrustrail.com^
 ||walrusviolet.com^
 ||waly7k3sg3.com^
 ||wan.liebao.cn/zt/
