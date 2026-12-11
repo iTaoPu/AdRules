@@ -7,7 +7,7 @@
 ! Description: Based on the Standard Edition List, with additional filters.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-11 19:43:55(GMT+8)
+! Version: 2026-12-11 19:45:23(GMT+8)
 ! Total count: 813936
 ###AC_ad
 ###AD_160
