@@ -7,7 +7,7 @@
 ! Description: Standard version. Merged from EasyList, EasyList China, etc., with additional custom rules.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-11 19:39:41(GMT+8)
+! Version: 2026-12-11 19:43:54(GMT+8)
 ! Total count: 137141
 ###AC_ad
 ###ADtip
