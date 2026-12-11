@@ -7,8 +7,8 @@
 ! Description: List for blocking ads in the Chinese region. Block Ads, Trackers, Malware, HTTPDNS, PCDN. 
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Update: 2026-12-11 19:36:48(GMT+8)
-! Total count: 224617
+! Update: 2026-12-11 19:39:44(GMT+8)
+! Total count: 224619
 /^.+stat\.kugou\.com/
 /^admarvel\./
 /^admaster\./
@@ -58153,6 +58153,7 @@
 ||erutinmos.snagajob.com^
 ||eruvjoqnyackpp.com^
 ||eruxqubjoayra.website^
+||ervaiwqvuhby.com^
 ||ervaring.theqlounge.nl^
 ||ervgyk.nomadgrills.com^
 ||ervtdgkyqbsdd.website^
@@ -220636,6 +220637,7 @@
 ||ygqmidqocwxra.space^
 ||ygsoeu.size.co.uk^
 ||ygtfgu.casamundo.nl^
+||ygtkcztgaufml.space^
 ||ygtlxefvgdaps.site^
 ||ygtonnwghswtx.space^
 ||ygtrus.chilli.no^
