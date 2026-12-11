@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-11 15:59:00(GMT+8)
-! Total count: 40664
+! Version: 2026-12-11 19:36:44(GMT+8)
+! Total count: 40680
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -14976,8 +14976,7 @@ pinshan.com##.b_adv
 pinshan.com##.b_adv2
 pinshan.com##.b_taobao
 pinshan.com##.bea_adv2
-pinterest.*,~ads.pinterest.com#$#replace-outbound-value 'Array.prototype.join' '"is_promoted":true' ''
-pinterest.com#@#[role="listitem"]:has(.box_k[class^="box_k margin"] + .Flex_w .FlexItem_w + .FlexItem_w)
+pinterest.*,~ads.pinterest.com#$#replace-outbound-value String.fromCharCode '"is_promoted":true' ''
 pipi.cn#@#.ad-root
 piratia.su###block-warning
 pirlotv.tv###ad_overlay
@@ -21750,6 +21749,7 @@ zzzyk.com###Tinfo
 ||amdc.m.taobao.com^
 ||amenpitau.com^
 ||amerzbj.cn^
+||amethystdawn.biz^
 ||amethystleaf.com^
 ||amethystzenith.com^
 ||amftsawknf.com^
@@ -22137,6 +22137,7 @@ zzzyk.com###Tinfo
 ||audiofanzine.com/sorrier^$script
 ||audiosunspelt.com^
 ||auete.pro/js/mcenter/
+||auletearces.com^
 ||auroraviolet.biz^
 ||autchoog.net^
 ||auth.be.sec.miui.com^
@@ -23144,6 +23145,7 @@ zzzyk.com###Tinfo
 ||bridgetnbe.com^
 ||briefcase95.com^
 ||briefstem.com^
+||brightborder.org^
 ||brightcloudvalley.com^
 ||brightcoral.biz^
 ||brightcoral.pro^
@@ -23493,7 +23495,6 @@ zzzyk.com###Tinfo
 ||cancellation39.com^
 ||cancellation58.top^
 ||candidpick.com^
-||canelasipid.com^
 ||canimgs.com/images/
 ||cannonborough.com^
 ||cannonchange.com^
@@ -24590,6 +24591,7 @@ zzzyk.com###Tinfo
 ||creatorpassenger.com^
 ||creatorsnote.com^
 ||creaturecabbage.com^
+||creekwillow.com^
 ||creeperpummels.com^
 ||creepingbrings.com^
 ||creptbabysitter.com^
@@ -25919,6 +25921,7 @@ zzzyk.com###Tinfo
 ||easyai.tech/wp-content/uploads/*-576x1024.
 ||easyicon.net/gg2019/
 ||easyliao.com^$third-party
+||easystone.pro^
 ||easysyncnews.com^
 ||eatablesquare.com^
 ||eaygjik.icu^
@@ -26342,6 +26345,7 @@ zzzyk.com###Tinfo
 ||esoterictools.com^
 ||esotvjhho.com^
 ||esozdcn.icu^
+||espiglebumpy.com^
 ||espleestrick.com^
 ||esprit-click.com/display.php$subdocument,third-party
 ||esprit-click.com/ec-async.js$script,third-party
@@ -26948,6 +26952,7 @@ zzzyk.com###Tinfo
 ||folha.uol.com.br/paywall/js/$script
 ||followborder.com^
 ||followingbehold.com^
+||fond-appointment.com^
 ||fondleaegipan.shop^
 ||fontke.com/custom/
 ||fontserif.com^
@@ -27972,6 +27977,7 @@ zzzyk.com###Tinfo
 ||guardedschool.com^
 ||guardeewansith.com^
 ||guardfruit.com^
+||guavaswitoto.cfd^
 ||guazimanhua.com/assets/ad/
 ||guazimanhua.com/assets/reader/mobile*-ad.js
 ||gubgonx.cn^
@@ -30396,6 +30402,7 @@ zzzyk.com###Tinfo
 ||keenporch.org^
 ||keenquill.com^
 ||keenriver.me^
+||keenyarn.com^
 ||kefeng56.com^$3p
 ||kegll5mwl2.com^
 ||kehbcv.top^
@@ -32700,6 +32707,7 @@ zzzyk.com###Tinfo
 ||nohcff.xyz^
 ||noiselessplough.com^
 ||noisilyinstantly.com^
+||nomismamohabat.com^
 ||nonchalantnerve.com^
 ||nondescriptcrowd.com^
 ||nondescriptnote.com^
@@ -32731,6 +32739,7 @@ zzzyk.com###Tinfo
 ||notrealcat.com^
 ||noundictionary.com^
 ||nourcomip.fun^
+||nova-echo-cdn-34.workers.dev^
 ||novaleelds.com^
 ||novaseekers.com^
 ||novret.com/?clickid=
@@ -32898,6 +32907,7 @@ zzzyk.com###Tinfo
 ||oddball-fat.pro^
 ||odj3j8dsff.com^
 ||odmerorlzo.com^
+||odorfulapheses.com^
 ||odzfjvbsd.com^
 ||oe8mnxdtoi.com^
 ||oe9s24wy9.com^
@@ -33668,6 +33678,7 @@ zzzyk.com###Tinfo
 ||plainsunset.com^
 ||plaitluctual.com^
 ||planebasin.com^
+||planetisland.biz^
 ||plantdahlia.com^
 ||plantviolet.com^
 ||plateau77.com^
@@ -36241,6 +36252,7 @@ zzzyk.com###Tinfo
 ||staregrownup.com^
 ||stareobjectedcipher.com^
 ||starkscale.com^
+||starletatheize.com^
 ||starnnews.com/banner/
 ||starrynets.com^
 ||starsmarter.com^
@@ -37235,6 +37247,7 @@ zzzyk.com###Tinfo
 ||topthink.com/api/basic/
 ||topthink.com/uploads/assistant/$image,domain=doc.thinkphp.cn
 ||topthrowbacks.com^
+||tornadonight.com^
 ||tornadorainbow.biz^
 ||tornadorainbow.info^
 ||tornadorainbow.me^
@@ -38307,6 +38320,7 @@ zzzyk.com###Tinfo
 ||voc.com.cn/js/xc/
 ||voc.com.cn/static/web/js/creattwo11.js
 ||vocalsure.com^
+||vohhgknsey.icu^
 ||voicepins.com^
 ||voidgoo.com^
 ||vojolj.icu^
@@ -38710,6 +38724,7 @@ zzzyk.com###Tinfo
 ||whispermeeting.com^
 ||whistle88.com^
 ||whistledwifeeverywhere.com^
+||whistleleering.com^
 ||whitening76.top^
 ||whkhct2lnf.com^
 ||whlwcahw1x.com^
@@ -39920,6 +39935,7 @@ zzzyk.com###Tinfo
 ||youku6.top^
 ||youle55.com^$3p
 ||youmelive.com/timg/
+||youngbanjo.com^
 ||youngbonnet.com^
 ||youngdawn.com^
 ||youp05.com^
