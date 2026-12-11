@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-11 09:56:06(GMT+8)
-! Total count: 40654
+! Version: 2026-12-11 15:59:00(GMT+8)
+! Total count: 40664
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -21730,6 +21730,7 @@ zzzyk.com###Tinfo
 ||alyssabelen.com^
 ||am.szhome.com^
 ||am3ydgq1h.com^
+||amazingarch.org^
 ||amazingaster.com^
 ||amazingfork.com^
 ||amazonaws.com.cn/static-documents/marketing/uda_banner_
@@ -23133,6 +23134,7 @@ zzzyk.com###Tinfo
 ||breezyiron.mobi^
 ||breezyiron.org^
 ||breezyrabbit.com^
+||breezyspoon.com^
 ||brendanbc.com^
 ||brewthing.com^
 ||brfgbn.xyz^
@@ -23430,6 +23432,7 @@ zzzyk.com###Tinfo
 ||c7bijgz6zr.com^
 ||c81.ipanocloud.com^
 ||c8q27tqnaw.com^
+||c8usy2ixx.com^
 ||c918sslye.com^
 ||c9pgryrmt4.com^
 ||c9r05q.com^
@@ -27791,6 +27794,7 @@ zzzyk.com###Tinfo
 ||granlite.com^
 ||grassfedsalmon.com^
 ||grassmoss.com^
+||grassviolet.com^
 ||grateful03.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
@@ -32057,6 +32061,7 @@ zzzyk.com###Tinfo
 ||mobzon.ru/adbp/adbp.js
 ||mockingeduardo.com^
 ||modern-oven.com^
+||moderndish.me^
 ||modernmoth.com^
 ||modestblock.com^
 ||modularmental.com^
@@ -32116,6 +32121,7 @@ zzzyk.com###Tinfo
 ||mosflower.cn^
 ||mossnight.com^
 ||mostlyfor.com^
+||mothdesert.com^
 ||motionarray.net^
 ||motionflowers.com^
 ||motionlessbelief.com^
@@ -33327,6 +33333,7 @@ zzzyk.com###Tinfo
 ||parnett55.xyz^
 ||parodostaunter.qpon^
 ||parrbetire.com^
+||parrotflame.com^
 ||parrotforest.biz^
 ||parrotforest.info^
 ||parrotforest.me^
@@ -35415,6 +35422,7 @@ zzzyk.com###Tinfo
 ||selornews.com^
 ||semicircle59.com^
 ||semicticken.com^
+||seminar87.com^
 ||semuadisini.xyz^
 ||sender.contentjs.com^$popup
 ||sendingspire.com^
@@ -35576,6 +35584,7 @@ zzzyk.com###Tinfo
 ||shinyalto.mobi^
 ||shinyalto.pro^
 ||shinybanjo.pro^
+||shinybook.mobi^
 ||shinypond.com^
 ||shinysail.com^
 ||shinyspice.com^
@@ -38251,6 +38260,7 @@ zzzyk.com###Tinfo
 ||visualcommservices.com^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
 ||vividbucket.com^
 ||vividcanopy.com^
+||vividcoast.biz^
 ||vividfrost.com^
 ||vividmeadow.com^
 ||vividplume.com^
