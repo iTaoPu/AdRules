@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-12 09:24:57(GMT+8)
-! Total count: 40708
+! Version: 2026-12-13 07:52:22(GMT+8)
+! Total count: 40726
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19676,6 +19676,7 @@ zzzyk.com###Tinfo
 ||2pbskwnni.com^
 ||2pogg4c.cn^
 ||2pqma2nuv.com^
+||2q09zlupl7.com^
 ||2qpqwkx.cn^
 ||2r1jqii2c.com^
 ||2r2zhs64a7.com^
@@ -20652,6 +20653,7 @@ zzzyk.com###Tinfo
 ||86uk.com/uploads/*0.gif
 ||86uk.com/uploads/*0x
 ||86uk.com^$subdocument
+||86w26080j6.com^
 ||876920.com^
 ||877mcpiom.com^
 ||87asa.com^
@@ -23541,6 +23543,7 @@ zzzyk.com###Tinfo
 ||capablejeans.com^
 ||capablekettle.com^
 ||capablepotato.com^
+||capablescarf.me^
 ||capacity88.top^
 ||capital-order.pro^
 ||capmaneleazar.com^
@@ -24732,6 +24735,7 @@ zzzyk.com###Tinfo
 ||curiousbath.biz^
 ||curiousbirch.mobi^
 ||curiouscanvas.info^
+||curiouscello.com^
 ||curiouschalk.com^
 ||curiousjeans.com^
 ||curiousmetal.com^
@@ -26031,6 +26035,7 @@ zzzyk.com###Tinfo
 ||efficientfrog.com^
 ||efficientkiwi.com^
 ||efficientlilac.com^
+||efficientsugar.com^
 ||efficientwing.com^
 ||effulgentnook.com^
 ||effulgenttempest.com^
@@ -26833,6 +26838,7 @@ zzzyk.com###Tinfo
 ||finelotus.com^
 ||finemines.com^
 ||finerecord.mobi^
+||finerecord.org^
 ||finestcertose.com^
 ||fintechpi.com^
 ||finvex.site^
@@ -26907,6 +26913,7 @@ zzzyk.com###Tinfo
 ||flash.cn/success/$popup
 ||flash.mycar168.com/data/js/
 ||flashtexting.com^
+||flaxalder.com^
 ||flaxstar.mobi^
 ||flaxstar.pro^
 ||fldlxx.icu^
@@ -27175,6 +27182,7 @@ zzzyk.com###Tinfo
 ||fundingchoicesmessages.google.com^
 ||fundingchoicesmessages.google.com^$third-party
 ||funny-tooth.com^
+||funnyangle.info^
 ||funnyangle.pro^
 ||funnycocoa.biz^
 ||funnycocoa.info^
@@ -28691,6 +28699,7 @@ zzzyk.com###Tinfo
 ||hornywood.tv/Webservices/jsParseLinks.aspx$script,third-party
 ||hornywood.tv/visitScript/$script,third-party
 ||horribletrainer.com^
+||horsedrizzle.me^
 ||horsesoda.com^
 ||horsiergrassed.com^
 ||hospitablehall.com^
@@ -30062,6 +30071,7 @@ zzzyk.com###Tinfo
 ||jpgupp8mi.com^
 ||jpqed.xyz^
 ||jptifzvqhanvha.com^
+||jpui6adfde.com^
 ||jpush0b.xyz^
 ||jpvrbt.xyz^
 ||jpysvip.net/ad/
@@ -33091,6 +33101,7 @@ zzzyk.com###Tinfo
 ||open.e.kuaishou.cn^
 ||open.e.kuaishou.com^
 ||open.oneplus.net^
+||opencello.me^
 ||opendsp.vip^
 ||openhorse.me^
 ||openinstall.io^$third-party
@@ -33213,6 +33224,7 @@ zzzyk.com###Tinfo
 ||owlsr.us^
 ||owlstwo.com^
 ||owltin.com^
+||owltulip.com^
 ||owlunimmvn.com^
 ||ownbricks.com^
 ||owqbirykia.com^
@@ -34796,6 +34808,7 @@ zzzyk.com###Tinfo
 ||restfultools.com^
 ||restorationbowelsunflower.com^
 ||restrainstorm.com^
+||restroom23.com^
 ||restructureinvention.com^
 ||rethephrased.com^
 ||retiadraffy.top^
@@ -35569,6 +35582,7 @@ zzzyk.com###Tinfo
 ||share.gzdsw.com^
 ||sharedswap.com^
 ||shareman.xyz^
+||sharkdrizzle.com^
 ||shatterloop.com^
 ||shbdyx.com^
 ||shbear.com^*/ad/
@@ -36166,6 +36180,7 @@ zzzyk.com###Tinfo
 ||splendidaspen.com^
 ||splendidlinen.com^
 ||splendidstone.com^
+||splendidwave.com^
 ||spleniidizzy.com^
 ||splicebook.com^
 ||splitolivile.qpon^
@@ -38826,6 +38841,7 @@ zzzyk.com###Tinfo
 ||withsharks.com^
 ||withsounds.com^
 ||wittypopcorn.com^
+||wityd3uuym.com^
 ||wizardbuck.com^
 ||wizardspunka.com^
 ||wizardstrategy.com^
@@ -39780,6 +39796,7 @@ zzzyk.com###Tinfo
 ||ycglik.icu^
 ||ycikokryl.com^
 ||yckamq.xyz^
+||ycrzo5n1vj.com^
 ||yczl5qg8jr.com^
 ||yd.gxdianhua.com^
 ||yd.linjuyihao.com^
@@ -39965,6 +39982,7 @@ zzzyk.com###Tinfo
 ||youmelive.com/timg/
 ||youngbanjo.com^
 ||youngbonnet.com^
+||youngcrayon.me^
 ||youngdawn.com^
 ||youp05.com^
 ||youqunjx.com^$3p
