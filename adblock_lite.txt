@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-13 07:52:22(GMT+8)
-! Total count: 40726
+! Version: 2026-12-13 20:34:45(GMT+8)
+! Total count: 40730
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -3659,7 +3659,6 @@ $websocket,domain=wap.yushuwu.cloud
 445nan.com##+js(set-constant, coupletData, [])
 445nan.com##+js(set-constant, midData, [])
 445nan.com##+js(set-constant, topData, [])
-445nan.com#@#.ad-box:not(#ad-banner):not(:empty)
 4algeria.com###exposeMask
 4algeria.com##.xenOverlay
 4anime.*#$#abort-current-inline-script eval '/break;case \\$\\./'
@@ -25869,6 +25868,7 @@ zzzyk.com###Tinfo
 ||e4iwtfza99.com^
 ||e4qn0um0b.com^
 ||e59x4phq3a.com^
+||e5er9tfyh.com^
 ||e5nnk.com^
 ||e68k5d1yw6.com^
 ||e75liqii98.com^
@@ -27144,6 +27144,7 @@ zzzyk.com###Tinfo
 ||fsxqfjkg.com^
 ||fszpzd.xyz^
 ||ft.com/a.html
+||ft114i56v.com^
 ||ft8e.top^
 ||ftchinese.com/a.html
 ||ftchinese.com/m/marketing/
@@ -34784,6 +34785,7 @@ zzzyk.com###Tinfo
 ||replays.net/j/pinglunshang.png
 ||report123.help^
 ||reportlog.dftoutiao.com^
+||represent27.com^
 ||requirejs.cn/ts.png
 ||requisite57.com^
 ||res*.pinpai8.cn^
@@ -34958,6 +34960,7 @@ zzzyk.com###Tinfo
 ||rnikvuneo.com^
 ||rnrjpr8gc.com^
 ||rnvwzd0t9.com^
+||rnzmwexic.com^
 ||roaddynamics.com^
 ||roadwalks.com^
 ||roamersitemise.com^
@@ -39666,6 +39669,7 @@ zzzyk.com###Tinfo
 ||xxmh645.com^
 ||xxniln.xyz^
 ||xxp4802or.com^
+||xxrcueex1.com^
 ||xxsmad4.com^
 ||xxsmad7.com^
 ||xxsmcps.com^
