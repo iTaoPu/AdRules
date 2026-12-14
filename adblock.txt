@@ -7,8 +7,8 @@
 ! Description: Standard version. Merged from EasyList, EasyList China, etc., with additional custom rules.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-14 08:19:39(GMT+8)
-! Total count: 137596
+! Version: 2026-12-14 08:40:13(GMT+8)
+! Total count: 137597
 ###AC_ad
 ###ADtip
 ###Ad-Container
@@ -118399,6 +118399,7 @@ zzzyk.com###Tinfo
 ||stats.evenchilada.com^
 ||stats.executebig.org^
 ||stats.exploratv.ca^
+||stats.ext.v35.us^
 ||stats.extendedstayamerica.com^
 ||stats.externulls.com^
 ||stats.externulls.com^$domain=beeg.com
