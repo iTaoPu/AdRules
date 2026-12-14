@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-13 20:34:45(GMT+8)
-! Total count: 40730
+! Version: 2026-12-14 08:19:38(GMT+8)
+! Total count: 40736
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -23801,6 +23801,7 @@ zzzyk.com###Tinfo
 ||cf7xvu3z6z.com^
 ||cfdns.vip^
 ||cfepws.com^
+||cfq892pkj.com^
 ||cfssi03yg3.com^
 ||cftiqxg3mp.com^
 ||cfzhushou.com^*/King_Chance_Layer.js
@@ -24291,6 +24292,7 @@ zzzyk.com###Tinfo
 ||colorfulafterthought.com^
 ||colorfulalmond.com^
 ||colorfulbonsai.com^
+||colorfulcandle.info^
 ||colorfulpet.com^
 ||colorfulsunset.com^
 ||coloringisland.com^
@@ -26063,6 +26065,7 @@ zzzyk.com###Tinfo
 ||ehfjup.xyz^
 ||ehh91kb6ic.com^
 ||ehk.trenhdg.com^
+||ehkyqsuth.com^
 ||ehsf5afviv.com^
 ||ehvkaakviw.com^
 ||ei6udchhys.com^
@@ -33298,6 +33301,7 @@ zzzyk.com###Tinfo
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
+||p7kgoxrho.com^
 ||p7w3bmhmns.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
@@ -34973,6 +34977,7 @@ zzzyk.com###Tinfo
 ||robustkettle.info^
 ||robustlamp.com^
 ||robustloaf.com^
+||robustwillow.org^
 ||rockagainst.com^
 ||rockradio.com^*/blockadblock-$script,domain=rockradio.com
 ||rockstargame.su/adb_script$script
@@ -36500,6 +36505,7 @@ zzzyk.com###Tinfo
 ||strivesquirrel.com^
 ||strokesystem.com^
 ||stronganise.me^
+||strongcork.com^
 ||strongercity.com^
 ||stronglark.com^
 ||strongpasta.com^
