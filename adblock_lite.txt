@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-17 03:01:03(GMT+8)
-! Total count: 40811
+! Version: 2026-12-17 14:10:19(GMT+8)
+! Total count: 40816
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -24805,6 +24805,7 @@ zzzyk.com###Tinfo
 ||cw9twuas.xyz^
 ||cwandlf.top^
 ||cwc494e.cn^
+||cwi7dgpfj.com^
 ||cwmlm.com^$3p
 ||cww.net.cn/include/show.asp?boardID=
 ||cww.net.cn/js/urdev.js
@@ -27681,6 +27682,7 @@ zzzyk.com###Tinfo
 ||glisteningguide.com^
 ||glisteningsign.com^
 ||glitteringbrook.com^
+||glitterpumps.com^
 ||glixaing.com^
 ||glmeilgroi.com^
 ||gloamsenceint.com^
@@ -31919,6 +31921,7 @@ zzzyk.com###Tinfo
 ||mentorsticks.com^
 ||meqanhm.icu^
 ||mercuryace.com^
+||mercurymouth.com^
 ||meremark.com^
 ||merequartz.com^
 ||meritvainlydarn.com^
@@ -33267,6 +33270,7 @@ zzzyk.com###Tinfo
 ||overflow33.com^
 ||overjoyedbicycle.com^
 ||overkick.com^
+||overnight22.com^
 ||overratedchalk.com^
 ||overture34.top^
 ||ovgadhtcyvak.in^
@@ -38211,6 +38215,7 @@ zzzyk.com###Tinfo
 ||vbopenbiznew.top^
 ||vbunpfvdn.com^
 ||vbw3q6jxn.com^
+||vcbqs4tmw.com^
 ||vchhgjkbod.icu^
 ||vclunl.icu^
 ||vcsc1fp2f.com^
