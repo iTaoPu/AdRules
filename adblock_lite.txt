@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-18 23:08:33(GMT+8)
-! Total count: 40865
+! Version: 2026-12-19 04:39:04(GMT+8)
+! Total count: 40871
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -2990,8 +2990,8 @@ $websocket,domain=wap.yushuwu.cloud
 12306.cn,club.pchome.net,qinbing.cn###slideBox
 12377.cn###notice
 123animehub.cc,123animes.ru,8phim1.net,actvid.*,airflix1.com,anifast.co,cineb.rs,cloudnestra.com,demonicscans.org,duboku.info,flixhq.to,gomovies.*,hdtoday.cc,hentai2read.com,himovies.sx,hurawatchz.to,jkanime.net,limetorrents.lol,links.totalsportekl.is,lulustream.com,luluvido.com,mangagun.net,mgeko.cc,mkvcinemas.*,moflix-stream.fans,motchill29.com,mov18plus.cloud,mov2day.*,movies4us.net,moviesapi.to,netmovies.to,nicomanga.com,phimando.com,phimlongtieng.net,popcornmovies.org,rawinu.com,rawkuma.net,readcomiconline.*,screenfetch4.cyou,seriesonline.*,stream18.net,toonily.com,torrentdownload.*,torrentdownloads.*,ttks.tw,tukipasti.com,updown.icu,vidora.stream,vidsonic.net,vidsrc.*,vidup.to,vsembed.*,watch-movies.com.pk,watchasians.cc,watchseries.*,weloma.*,ythd.org#$#abort-current-inline-script addEventListener HTMLAllCollection;
+123av.com,123movierulz.*,38x.io,4khd.com,4meplayer.pro,5masterzzz.*,5movierulz2.*,5play.app,7movierulz1.*,7moviesrulz.*,aagmaal.com,abstream.to,adultclips.xyz,adultdvdparadise.com,adultgamescollector.com,alex71.com,allpornflix.com,allpornstream.com,animahd.com,ansembed.net,apksum.com,area.waffi.cloud,armcomix.com,av.seeks.cloud,aznocomics.com,bellezashot.com,bigbuttshubvideos.com,camsmut.com,cdn.hentaianimezone.com,cine.su,clickapi.net,cloudfam.io,cloudhostt.com,cloudwish.xyz,cmsdetect.com,comicsz.com,comix.to,content.st,cosplay18.pics,cpmlink.net,crypt.cybar.to,crystal-launcher.net,czzbgnw.com,datavaults.co,deemix.org,diostream.cc,dlhd.*,downloadyoutubesubtitles.com,dromendra.com,easyvidplayer.com,embed4me.com,embedseek.com,embedsports.top,ezplayer.me,familyporn.tv,favcomics.com,fbol.top,fikfap.com,fileserve.com,filespayouts.com,financeehelp.com,flixcdn.cyou,freeomovie.info,freexxx.to,fullxxxmovies.me,funlove.info,galaxyporn.net,getav.net,getmodsapk.cc,giobeqw.com,gosbagotui.com,gvhot.net,hentakugames.com,hianime.*,hianimez.*,hotchamas.com,hydrahd.com,iceporn.net,igram.world,iir.la,imagebam.com,jamespatterncamera.com,javhd.today,javplayer.cc,javsubidn.tv,jouasbgo.com,juliaeachsomeone.com,katestube.com,kecapku.com,kissanime.*,kreditexperte.online,linegee.net,lokerwfh.net,love4u.net,mangaberri.com,mangacherri.com,mangoporn.co,manhwahentai.me,masrawytrend.com,megatukmax.xyz,meong.club,mixzdrive.com,mmsi01.com,mmsi02.com,mntest.seeks.cloud,mobiletvshows.site,mountainpages.cc,movieruls.*,movierulz.*,movierulz2free.*,movierulzfree.*,movierulzs.*,movierulzwatch.*,movierulzz.*,movies4u.*,moviesrulz.*,moviesrulzfree.*,muchohentai.com,mygomp3.com,net11.cc,netflixporno.net,nhdapi.com,nhentai.to,nicomanga.com,nihonkuni.com,nomorflix.cc,nutripulse.one,nuvid.tv,nxprime.in,nyaa.land,oii.la,oisauh.com,onionplay.*,pahe.*,pandamovie.*,pandamovies.*,player.videasy.*,player2.cdnlivestream.xyz,player4me.*,porn4days.*,pornbusy.com,pornhottube.com,pornkino.cc,pornlib.*,pornslash.com,pornwatch.ws,pornx.to,primepages.sbs,primesrc.me,primesunny.click,primewire.*,puregirl.tv,rawinu.com,richpopup.com,rlx7.com,rootz.so,rpmlive.online,rule34porno.cc,rule34video.co,sassytube.com,seekplayer.vip,seekplays.com,selfhostt.com,sexiestpicture.com,shannoncoldalready.com,sharedwebs.com,shortnest.com,slaughtergays.com,smplace.com,speedporn.*,spencerdevs.xyz,ssdhostting.com,stellarconductornexus.com,streamdesi.com,streamhls.to,streamporn.nl,streamvid.dev,sulasok.*,sulasokvid.*,sulasokvids.*,svstream.cc,swiftuploads.com,taboofox.com,techbixby.com,techbloogs.com,teknoasian.com,themepluginblog.com,themezon.net,totalsportekhd.st,tpi.li,travelironguide.com,tubeon.com,tubeon.net,tubewav.com,tutwuri.id,tvi.la,unicorn.asso.eu.org,upns.live,upns.online,vercel.app,vid-snap-player.com,vidara.to,vidfast.vc,vidlink.pro,vidnest.fun,vidnest.live,vidplayer.live,vids.st,vidsrc.*,vidsrc2.*,viduyy.com,vidzen.fun,vikingf1le.us.to,vipergirls.to,watchluna.com,watchluna.to,watchmoviesrulz.com,watchpornfree.*,watchxxxfree.pw,weloma.*,x-x-x.tube,xdabo.com,xh.video,xporn.mom,xsz-av.com,xtapes.me,xvideos-full.com,xvideos.com,xxxparodyhd.net,xxxscenes.net,xxxstream.me,y2down.cc,yeptube.*,yomovies.*,yt1s.com.co,ytapi.cc,zdrive.to,zflix.me#$#prevent-window-open /./
 123av.com,4gay.fans,8teenxxx.com,adult-empire.com,ai18.pics,allclassic.porn,aznude.com,bdsmstreak.com,bondagevalley.cc,boobsnbuns.com,cnxx.me,colegialasdeverdad.com,criollasx.com,dp-vids.com,foxnxx.com,freepublicporn.com,gaypornhdfree.com,gaypornhot.com,gaypornlove.net,gifcandy.net,hcbdsm.com,hentai2w.com,hentai4k.com,jav101.online,javboys.*,javcensored.net,javideo.net,javtnt.com,jptt.tv,mairimashitairuma-kun.com,manhwaclub.net,mens1069.com,mygoodporn.tv,njav.tv,nsfw247.to,nudebeachpussy.com,pornegy.com,pornky.com,pornopicshub.com,pornjav.tv,r34porn.net,rule34ai.art,saradahentai.com,shyfap.net,solopornoitaliani.xxx,sxypix.com,teenager365.to,sexallarab.com,thehentaiworld.com,wow-xxx-videos.com,xasiat.com,xkeezmovies.com,xmegadrive.com,xnxx93.com,xxbrits.com,al4a.com,between-legs.com,cherrygasp.com,elgranonan.com,exeporn.net,foxprn.com,freepornsex.net,gaystream.pw,hentaiarena.com,hentaienglish.com,holaporno.xxx,japteenx.com,javball.com,koreaporono.com,lolpol2.com,maxegatos.net,meumundogay.net,missavporn.live,mundoporn.net,nudetik.com,otubex.com,pornalternatives.com,pornblade.com,pornfelix.com,pornlore.com,pornxxxxtube.net,pxp.*,sexporner.com,sxyprn.*,tubeasiancams.com,tubxporn.com,ukdevilz.com,wild-pornstars.com,x-fetish.tube,xxxcinema.tube,xxxsona.com#$#prevent-listener /click|load/ popMagic
-123movierulz.*,5movierulz2.*,5play.app,7movierulz1.*,7moviesrulz.*,adultclips.xyz,adultdvdparadise.com,allpornflix.com,allpornstream.com,ansembed.net,armcomix.com,aznocomics.com,bellezashot.com,cine.su,comicsz.com,cloudwish.xyz,czzbgnw.com,favcomics.com,freeomovie.info,fullxxxmovies.me,iceporn.net,javhd.today,jamespatterncamera.com,juliaeachsomeone.com,mangoporn.co,movieruls.*,movierulz.*,movierulz2free.*,movierulzfree.*,movierulzs.*,movierulzwatch.*,movierulzz.*,moviesrulz.*,moviesrulzfree.*,muchohentai.com,net11.cc,netflixporno.net,oisauh.com,onionplay.*,pandamovie.*,pandamovies.me,porn4days.*,pornbusy.com,pornkino.cc,pornwatch.ws,primepages.sbs,primesrc.me,primewire.*,richpopup.com,rule34porno.cc,sassytube.com,sexiestpicture.com,shannoncoldalready.com,slaughtergays.com,smplace.com,speedporn.*,stellarconductornexus.com,streamhls.to,sulasok.*,sulasokvid.*,sulasokvids.*,tubeon.com,tubeon.net,vid-snap-player.com,vidara.to,vipergirls.to,watchmoviesrulz.com,watchpornfree.*,watchxxxfree.pw,xh.video,xtapes.me,xvideos.com,xxxparodyhd.net,xxxscenes.net,xxxstream.me,yomovies.*#$#prevent-window-open /./
 123movies-official.net,1film.to,actvid.com,animefrenzy.net,apkmody.io,atomohd.app,atomtt.com,cineb.*,d123movies.to,dsvplay.com,f2movies.to,fc2stream.tv,filmlinks4u.online,flemmix.*,gogoanime.*,goyabu.com,hdtoday.*,hdtodayz.*,hentai20.com,kimcartoon.*,kisstvshow.to,lalamanga.com,mangadna.com,mangahere.onl,manganato.com,manhwax.com,mdfx9dc8n.net,movies123.sbs,movies123.studio,moviesjoy.*,oneupload.*,prmovies.*,readmanganato.com,soap2day.*,socialmediagirls.com,solarmovie.*,supremejav.com,tinyzonetv.to,tipfly.xyz,turbovidhls.com,udvl.com,upload4earn.org,uploadbyte.com,ups2up.*,vidbem.com,watchseries.*,wiflix-max.site,wiflix.*,yomovies1.online,yts-official.*,yts.*,zoechip.*#$#abort-on-property-read localStorage;
 123moviesgo.*#$#abort-on-property-write atAsyncContainers; abort-current-inline-script Math /break|case/
 123pan.cn##.web-wrap > div:has(> img[src^="https://statics.123pan.com/"])
@@ -3695,7 +3695,7 @@ $websocket,domain=wap.yushuwu.cloud
 4gtv.tv##+js(prevent-fetch, pagead2.googlesyndication.com)
 4hu.tv##.couplet-left
 4hu.tv##.wrap > div.mod > div.row > dl:has(> dt > a[target="_blank"]:not([href^="/html/"]) > img)
-4khd.com,f4splay.vip,f4scdn.com,ssuu.uk,uuss.uk,gghh.uk,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,nexify-zone.com,wallpaperalchemy.com,web.nxsha.app,hfjsg.ssuu.uk,porn3dx.com,porner.io,yesporn.io#$#prevent-window-open _blank
+4khd.com,f4splay.vip,f4scdn.com,fmodsfile.com,ssuu.uk,uuss.uk,gghh.uk,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,nexify-zone.com,wallpaperalchemy.com,web.nxsha.app,hfjsg.ssuu.uk,porn3dx.com,porner.io,yesporn.io#$#prevent-window-open _blank
 4khd.com,ssuu.uk,uuss.uk,gghh.uk##.centbtd
 4khd.com,ssuu.uk,uuss.uk,gghh.uk##iframe.popup-iframe
 4khd.com,ssuu.uk,uuss.uk,gghh.uk#$#abort-on-property-write varfdghfv2
@@ -7306,8 +7306,8 @@ beanfun.com#@#.ad-slider
 beatvn.online#$#abort-current-inline-script document.addEventListener Redirect
 beauty321.com##.pc_ads
 bebasbokep.online#$#prevent-window-open /./ 1000 iframe
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
+bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/; replace-argument Element.prototype.setAttribute 1 '/^https:[/][/][^/]+[/][^/.?#]+[.]js$/' 'data:text/javascript;base64,KCk9Pnt9'
+bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag false; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-write Object.prototype.ADBLOCK_REPORT false
 beebom.com#$#prevent-element-src-loading script /ad-shield/
 beeg.com,hdzog.com,hotmovs.com,oral-amateure.com,upornia.com,voyeurhit.com#$#abort-on-property-write ads_priv
@@ -8046,7 +8046,7 @@ chineseinla.com##.deal_discount
 chineseinla.com##.forum_banner_ads
 chineseinla.com##.text-ads-col
 chineseinla.com##div[style^="position:absolute;"][style$=":0px;top:30px;"]
-chip.de##a:not([class]):not([id]):has(> span img[src*="quadro.burda-forward.de/ctf/"])
+chip.de##a:has(img[src*="quadro.burda-forward.de/ctf/"][alt=""]:not([srcset]):not([loading]):not([data-hk]):not([data-qa-channel-promo-banner-image]))
 chip.de,focus.de#$#json-override 'showAdLoading enableHomadDesktop' false adWaterfallSettings
 chip.de,focus.de,golem.de#$#replace-xhr-response 'jsonpath($.enabled)' false /force_disabled|testadtags/
 chiphell.com###diy2 + div
@@ -8694,7 +8694,7 @@ dataguru.cn###bg
 dataguru.cn###popDiv
 datanodes.to##body > form[method="POST"][target="_blank"] {remove:true;}
 datanodes.to#$#hide-if-matches-xpath './/a[@rel][@target="_blank"]/img[@alt="Watch Movie"][@style]/ancestor-or-self::div[1]'
-datavaults.co,fuckingfast.*,uploadrar.com,multiup.io,zpaste.net#$#abort-current-inline-script document.defaultView.atob ''
+datavaults.co,fuckingfast.*,uploadrar.com,multiup.io,repack-games.com,zpaste.net#$#abort-current-inline-script document.defaultView.atob ''
 dav01.com##.adwraper
 daweijita.com##.sidebar-right > .widget-box:first-child
 dayanzai.me##.at1
@@ -13480,6 +13480,7 @@ medical-club.net##.blocker-notice,.blocker-overlay
 medsci.cn##.adv1201
 mefcl.com##article:has(span.sticky-icon)
 mega.nz#$#replace-fetch-response '/aurl/' '' /mega.co.nz/
+mega4upload.net,jouasbgo.com,gosbagotui.com,fileguard.cc,kaa.al,movielinkbd.*,anime4up.rest,1movielinkbd.com#$#abort-current-inline-script EventTarget.prototype.addEventListener window.open
 megacloud.*#$#hide-if-matches-xpath './/div[@id="megacloud-player"]//a[@id="closeBanner"][@style]'
 megafilmeshd.net###ad1
 megafilmeshd.net###ad2
@@ -14794,6 +14795,7 @@ p9.com.tw##.contentRightAd
 pa1151.top##a[href="https://dage.top/"]
 pa1151.top##a[href="https://dagexxx.com"]
 pabopa.com##DIV[style='width: 100%;'],DIV[carousel-item],#slide.layui-carousel,.closeable
+pahe.plus#$#prevent-listener error getPropertyValue; override-property-read onclick null
 painart.ru##body > div[id][style^="display: block"][style*="background: red"]
 paipancon.com#$#abort-current-inline-script WebAssembly Promise; abort-current-inline-script WebAssembly atob; abort-on-property-read popns
 pan.baidu.com###share_ad_info_panl
@@ -15805,7 +15807,7 @@ sameday.costco.*##div[id]:has(> div > div > div > a img[src*="display.instacart.
 sameday.costco.*##div[id]:has(> div > div > section > a img[src*="display.instacart.com"]):has(> div > div > section > a h2)
 sameday.costco.*##div[id]:has(> div[id] > a img[src*="display.instacart.com"]):has(> div[id] li img[src*="display.instacart.com"])
 sameday.costco.*#$#abort-current-inline-script setTimeout ic-detect-ad-block; override-property-read ADBLOCK_DETECTED false
-sameday.costco.*#$#race start; hide-if-matches-xpath './/pv-tag/ancestor::li[1]'; hide-if-matches-xpath './/div[@role="group"][.//pv-tag]/ancestor::li[1]'; race stop;
+sameday.costco.*#$#hide-if-matches-xpath './/div[@data-item-card]/div[@role="group"]/section[*]/ancestor::li[1]'
 sameday.costco.*#$#race start; hide-if-matches-xpath '//div[@id]/div[contains(@id,"-content")][a[img[contains(@alt,"Ad")]] or .//div[starts-with(@id,"video-player")]]/parent::div'; hide-if-matches-xpath '//div[@id]/section[contains(@id,"-content")][a[img[contains(@alt,"Ad")]] or .//div[starts-with(@id,"video-player")]]/parent::div'; race stop;
 samehadaku.net#@##adsense
 samsclub.com##div[class="analytics"][data-strategy="Sponsored products"]
@@ -36291,6 +36293,7 @@ zzzyk.com###Tinfo
 ||spicesonwheels.com^
 ||spicevikings.com^
 ||spiffymachine.com^
+||spikeearrings.com^
 ||spirebaboon.com^
 ||spiritednow.xyz/ad^$subdocument,domain=pressian.com
 ||spiritedprefer.com^
@@ -37046,6 +37049,7 @@ zzzyk.com###Tinfo
 ||tergantbegnaw.com^
 ||termvb.xyz^
 ||terndzbaritzpw.com^
+||terracereads.com^
 ||terriblethumb.com^
 ||terrynow.com^$csp=script-src 'self' * 'unsafe-eval'
 ||testadmiral.com^
@@ -37432,6 +37436,7 @@ zzzyk.com###Tinfo
 ||toucanmaple.biz^
 ||toucanmaple.pro^
 ||touchyjewed.com^
+||touchywires.com^
 ||touimg.com/u/20200306/12094716.gif
 ||touimg.com/u/20200419/18431854.gif
 ||touimg.com/u/20200510/2142*.gif
@@ -37603,6 +37608,7 @@ zzzyk.com###Tinfo
 ||ttks.tw/js/otherad.
 ||ttkxny.com^
 ||ttly888.com^
+||ttqvocud.com^
 ||ttvosc.com^
 ||ttykabh.icu^
 ||ttzerqriro.com^
