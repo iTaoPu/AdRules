@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-19 04:39:04(GMT+8)
-! Total count: 40871
+! Version: 2026-12-19 13:29:11(GMT+8)
+! Total count: 40875
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20908,6 +20908,7 @@ zzzyk.com###Tinfo
 ||9bialak0c.com^
 ||9cc9ckp.com^
 ||9ck9umcyvt.com^
+||9ckex7lxg.com^
 ||9dehzr5d2i.com^
 ||9dl3w12u5.com^
 ||9duw.com/js/sj
@@ -32124,6 +32125,7 @@ zzzyk.com###Tinfo
 ||mixplays.com^
 ||miyushu.com^
 ||mj2fdb4kdq.com^
+||mjcnps2nd.com^
 ||mjf6aq4jua.com^
 ||mjg0310.com^
 ||mjpauup21.com^
@@ -32659,6 +32661,7 @@ zzzyk.com###Tinfo
 ||newsboydurance.cfd^$popup
 ||newsletterwoot.com^
 ||newspage.xilu.com/model/visitlog.js
+||newspaper65.com^
 ||newsres.cn/temp/tempad
 ||newtalk.tw/js/ad/
 ||newtsbowk.com^
@@ -39441,6 +39444,7 @@ zzzyk.com###Tinfo
 ||xdyn03121jy.com^
 ||xdyn03130jy.com^
 ||xdyn03131jy.com^
+||xe9plzebu.com^
 ||xeb3x4yj4t.com^
 ||xecner.top^
 ||xeghes.fun^
