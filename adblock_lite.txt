@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-19 22:23:08(GMT+8)
-! Total count: 40878
+! Version: 2026-12-20 03:54:12(GMT+8)
+! Total count: 40880
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -36266,6 +36266,7 @@ zzzyk.com###Tinfo
 ||spatula93.top^
 ||spcode.baidu.com^
 ||specialbeanie.com^
+||specialflame.mobi^
 ||specialkayak.com^
 ||specialllama.com^
 ||specialscissors.com^
@@ -36701,6 +36702,7 @@ zzzyk.com###Tinfo
 ||suning.cn^$domain=qianggou5.com
 ||suning.com/cpc/getCpcSearchDatasRev?
 ||suning.com/getCpcDatas?
+||sunnybasil.info^
 ||sunnybutton.me^
 ||sunnylinen.biz^
 ||sunnylinen.mobi^
