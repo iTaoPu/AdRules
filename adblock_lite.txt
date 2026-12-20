@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-20 22:41:03(GMT+8)
-! Total count: 40899
+! Version: 2026-12-21 04:11:24(GMT+8)
+! Total count: 40904
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -23616,6 +23616,7 @@ zzzyk.com###Tinfo
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
+||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
@@ -24371,6 +24372,7 @@ zzzyk.com###Tinfo
 ||comedy34.com^
 ||comefromchina.com/images/128bestbuy
 ||cometaster.com^
+||cometbamboo.com^
 ||cometquote.com^
 ||comfortablecheese.com^
 ||comicbox.xyz/getAdsData
@@ -30098,6 +30100,7 @@ zzzyk.com###Tinfo
 ||jmcomic1.me/static/resources/lp.php
 ||jmcomic1.me/static/resources/old/images/AD/
 ||jmesxbe.icu^
+||jmg2fg667l.com^
 ||jmhfw.com/index.php?/ajax/get_adv/
 ||jmosl.com^
 ||jmr.nnxiant.cn^
@@ -33489,6 +33492,7 @@ zzzyk.com###Tinfo
 ||parnett55.xyz^
 ||parodostaunter.qpon^
 ||parrbetire.com^
+||parrotclover.com^
 ||parrotflame.com^
 ||parrotforest.biz^
 ||parrotforest.info^
@@ -38750,6 +38754,7 @@ zzzyk.com###Tinfo
 ||warmafterthought.com^
 ||warmbird.mobi^
 ||warmflag.me^
+||warmflag.pro^
 ||warmlyanti.com^
 ||warmquiver.com^
 ||warmrobin.com^
