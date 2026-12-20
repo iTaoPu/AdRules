@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-20 03:54:12(GMT+8)
-! Total count: 40880
+! Version: 2026-12-20 13:20:42(GMT+8)
+! Total count: 40888
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -24,7 +24,7 @@
 ###ZAML
 ###Zi_ad_a_H
 ###\31 280_adv
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ###aabl-container
 ###aafoot.top_box
 ###aafoot[class^="top_box"]
@@ -20021,6 +20021,7 @@ zzzyk.com###Tinfo
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
+||4hu.tv/json/i/*.json
 ||4hw.com.cn/js/common.js
 ||4i2q0y9wv.com^
 ||4ikj2pbeqb.com^
@@ -20270,6 +20271,7 @@ zzzyk.com###Tinfo
 ||5enhjla7z.com^
 ||5etv.com^$third-party
 ||5eyal1g5a9.com^
+||5ez1vpzobv.com^
 ||5f1qyi04vz.com^
 ||5fth4fidc4.com^
 ||5fz.cc/t/aimg/tao
@@ -28819,6 +28821,7 @@ zzzyk.com###Tinfo
 ||hqvldtiayuvrho.com^
 ||hqvrvageaf.com^
 ||hqzcths.cn^
+||hr9ybtxgwv.com^
 ||hrhojxbkc2.com^
 ||hrjg.com.cn^$3p
 ||hrmwxu.com^
@@ -29677,6 +29680,7 @@ zzzyk.com###Tinfo
 ||ismalhamulus.com^
 ||isolatedfrom82.com^
 ||isoptichabiru.com^
+||isrh8hj675.com^
 ||isso.com.cn/club/adv
 ||isso.com.cn^*/A-D/
 ||isthmus08.top^
@@ -30866,6 +30870,7 @@ zzzyk.com###Tinfo
 ||lakeacorn.pro^
 ||lakefish.xyz^
 ||lakeletbothria.com^
+||lakemoss.info^
 ||lakesecure.com^
 ||lakjdskls.zhdchb.com^
 ||lalabaos1022.top^
@@ -32545,6 +32550,7 @@ zzzyk.com###Tinfo
 ||naturalotter.info^
 ||naturalotter.me^
 ||naturaltoast.com^
+||nauseated06.com^
 ||nautical-hand.com^
 ||nauticalfox.com^
 ||nawpush.com^
@@ -36266,6 +36272,7 @@ zzzyk.com###Tinfo
 ||spatula93.top^
 ||spcode.baidu.com^
 ||specialbeanie.com^
+||specialflame.me^
 ||specialflame.mobi^
 ||specialkayak.com^
 ||specialllama.com^
@@ -37366,6 +37373,7 @@ zzzyk.com###Tinfo
 ||toastspinner.com^
 ||toasttutor.com^
 ||tobapplog.ctobsnssdk.com^
+||tobjobbnmi.icu^
 ||toblog.ctobsnssdk.com^
 ||tocologist44.top^
 ||todayapp.tv^$popup,3p
