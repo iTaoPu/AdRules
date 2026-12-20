@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-20 13:20:42(GMT+8)
-! Total count: 40888
+! Version: 2026-12-20 22:41:03(GMT+8)
+! Total count: 40899
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19314,6 +19314,7 @@ zzzyk.com###Tinfo
 ||13afemc28.com^
 ||13hangpifa.com^
 ||13txt.net/js/ssgdd.
+||13ymospvsp.com^
 ||141.105.69.88/eticilbup/$image,subdocument,script
 ||141h.com/data/attachment/noblock/cf/
 ||148a0hqnen.com^
@@ -20737,6 +20738,7 @@ zzzyk.com###Tinfo
 ||8fdmj67f5e.com^
 ||8feichai.com^
 ||8fjklyd4os.com^
+||8ftw3tdxgs.com^
 ||8g0j.cn^
 ||8g2a7mifv.com^
 ||8gp4wjq3.com^
@@ -23148,6 +23150,7 @@ zzzyk.com###Tinfo
 ||bp8mct71pn.com^
 ||bphzzzguoqrnxu.com^
 ||bpimg.com/4851/19f7543667f26682.jpg
+||bpk4w2ulox.com^
 ||bpucmkg.com^
 ||bpztsxx.com^
 ||bqdzvl.xyz^
@@ -25735,6 +25738,7 @@ zzzyk.com###Tinfo
 ||ds.ruanwengfa.com^
 ||ds1.kaijia.com^
 ||ds8k3y2d5n.com^
+||dsaki8cere.com^
 ||dsbjdeh.cn^
 ||dsbt7.com^
 ||dsdklnks.com^
@@ -26683,6 +26687,7 @@ zzzyk.com###Tinfo
 ||familydoctor.com.cn/c/a/000/ggw_
 ||famineshilling.com^
 ||famorlymal.com^
+||famousazalea.com^
 ||famousrabbit.com^
 ||fancierregula.com^
 ||fancyactivity.com^
@@ -27718,6 +27723,7 @@ zzzyk.com###Tinfo
 ||gloriousbeef.com^
 ||gloriousberry.info^
 ||gloriousberry.pro^
+||gloriouscarpet.com^
 ||gloriouscottage.com^
 ||gloriousdenim.pro^
 ||glowinghoney.mobi^
@@ -31487,6 +31493,7 @@ zzzyk.com###Tinfo
 ||lu.sogoucdn.com^
 ||lu228.com/ajs/
 ||luciochen.cn^
+||luckycactus.pro^
 ||luckyorange.com^
 ||luckyshelf.com^
 ||lucroustoxcatl.com^
@@ -35166,6 +35173,7 @@ zzzyk.com###Tinfo
 ||rszkhn.xyz^
 ||rt36a6gqfk.com^
 ||rt5x78mhcq.com^
+||rt6zaunou7.com^
 ||rta4z4ncsl.com^
 ||rtb.julang.taobao.com^
 ||rtborp.xyz^
@@ -35758,6 +35766,7 @@ zzzyk.com###Tinfo
 ||shinyalto.mobi^
 ||shinyalto.pro^
 ||shinybanjo.pro^
+||shinybead.info^
 ||shinybloom.me^
 ||shinybook.mobi^
 ||shinypond.com^
@@ -38108,6 +38117,7 @@ zzzyk.com###Tinfo
 ||usc8nll40.com^
 ||uscatherineaa.com^
 ||usefulblock.com^
+||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
 ||usefulstar.com^
@@ -38739,6 +38749,7 @@ zzzyk.com###Tinfo
 ||warlessstarved.com^
 ||warmafterthought.com^
 ||warmbird.mobi^
+||warmflag.me^
 ||warmlyanti.com^
 ||warmquiver.com^
 ||warmrobin.com^
