@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-22 01:59:44(GMT+8)
-! Total count: 40939
+! Version: 2026-12-22 14:52:31(GMT+8)
+! Total count: 40949
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20569,6 +20569,7 @@ zzzyk.com###Tinfo
 ||78dm.net/acg_201*_1680
 ||78dm.net/channel/test?
 ||78land.com/js/fumeiti.js
+||78lrsb2ldo.com^
 ||79181531227.com^
 ||797sun.com/include/js/common_footer.
 ||7996epzfh.com^
@@ -24169,6 +24170,7 @@ zzzyk.com###Tinfo
 ||clcmdie.com^
 ||cleanerfoldopenly.com^
 ||cleanhaircut.com^
+||cleankettle.com^
 ||cleargarden.me^
 ||clearjersey.com^
 ||clearparcel.info^
@@ -25600,6 +25602,7 @@ zzzyk.com###Tinfo
 ||dodo8.com/template/*/images/g_js/
 ||doekknape.cfd^
 ||doethemydea.com^
+||dofmamonyj.icu^
 ||dofmwousyu.icu^
 ||dogbedscentral.com^
 ||dogcollarfavourbluff.com^
@@ -29247,6 +29250,7 @@ zzzyk.com###Tinfo
 ||iemshbwfg.com^
 ||iemwbu.cn^
 ||iephrenhq.com^
+||if5m4go0d1.com^
 ||ifawj9hvvl.com^
 ||ifb33zuqc.com^
 ||ifdvlh.cn^
@@ -30158,6 +30162,7 @@ zzzyk.com###Tinfo
 ||joyouscocoa.com^
 ||joyouspool.com^
 ||joyoussurprise.com^
+||joyouszebra.info^
 ||jozx7iukw8.com^
 ||jp1357.com/addon/
 ||jp2468.com/addon/
@@ -30406,6 +30411,7 @@ zzzyk.com###Tinfo
 ||jzxpxj.xyz^
 ||k04y9ezfjw.com^
 ||k06kldksi3.com^
+||k086c240xe.com^
 ||k08tn5uk9.com^
 ||k0b9nwt6d.com^
 ||k0jw6qzyh.com^
@@ -31201,6 +31207,7 @@ zzzyk.com###Tinfo
 ||liveany.com/images/8d8d.gif
 ||livefootballhd.net/ad.html$subdocument
 ||livelumber.com^
+||livelyalmond.com^
 ||livelycanoe.com^
 ||livelydonut.biz^
 ||livelylaugh.com^
@@ -32111,6 +32118,7 @@ zzzyk.com###Tinfo
 ||mingtians.top^
 ||mini.hao123.com^
 ||minibilling.com^
+||minimum75.com^
 ||miniurls.co/Webservices/jsParseLinks.aspx$script,third-party
 ||miniurls.co/visitScript/$script,third-party
 ||minixiazai.com/others/all_soft.js
@@ -32374,6 +32382,7 @@ zzzyk.com###Tinfo
 ||mtmkfjbitxzlhijfcenx.top^
 ||mttpsy6666.cc^
 ||mu6m1.com^
+||muagcoqppa.com^
 ||muchenzhongguo.com^
 ||mucuslotos.com^
 ||muddledaftermath.com^
@@ -38787,6 +38796,7 @@ zzzyk.com###Tinfo
 ||warmbird.mobi^
 ||warmflag.me^
 ||warmflag.pro^
+||warmiris.com^
 ||warmlyanti.com^
 ||warmquiver.com^
 ||warmrobin.com^
