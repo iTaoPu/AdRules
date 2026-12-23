@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-23 23:53:01(GMT+8)
-! Total count: 40615
+! Version: 2026-12-24 05:25:06(GMT+8)
+! Total count: 40622
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19442,6 +19442,7 @@ zzzyk.com###Tinfo
 ||199.180.100.185/love44^
 ||1990tu.com^$3p
 ||1999019.com^
+||199taiirg.com^
 ||19dkfu1wg.com^
 ||1a7pxa2r7.com^
 ||1aa0yygqst.com^
@@ -21588,6 +21589,7 @@ zzzyk.com###Tinfo
 ||airyfalcon.info^
 ||airygarden.com^
 ||airyorchid.com^
+||airyturtle.me^
 ||aisixiang.com/images/*-20
 ||aisnj.cn^
 ||aispyd.icu^
@@ -22067,6 +22069,7 @@ zzzyk.com###Tinfo
 ||artisticcoast.pro^
 ||artisticspice.pro^
 ||artisticsway.com^
+||artisticyarn.me^
 ||artjnley.com^
 ||arts-cloud.net^
 ||arubahello.com^
@@ -24676,6 +24679,7 @@ zzzyk.com###Tinfo
 ||crzzbyrea5.com^
 ||cs.37see.com^$3p
 ||cs.luckyorange.net^
+||csagy26co.com^
 ||csaimall.com^$popup,3p
 ||cscbd31jv.com^
 ||csdn.net/ggmm/
@@ -27660,6 +27664,7 @@ zzzyk.com###Tinfo
 ||gloriouscarpet.com^
 ||gloriouscottage.com^
 ||gloriousdenim.pro^
+||glowingcrayon.com^
 ||glowinghoney.mobi^
 ||glowingmeadow.com^
 ||glowingstream.com^
@@ -32480,6 +32485,7 @@ zzzyk.com###Tinfo
 ||neatbread.com^
 ||neatcosmos.com^
 ||neatpiano.com^
+||neatpine.com^
 ||neatrule.com^
 ||neatshade.com^
 ||neatwheel.com^
@@ -38407,6 +38413,7 @@ zzzyk.com###Tinfo
 ||vxydbok.com^
 ||vyar221.net^
 ||vyczp.cn^
+||vyjpuhny.com^
 ||vyq5segjv.com^
 ||vyreat.icu^
 ||vysr4o0eg.com^
