@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-23 05:35:17(GMT+8)
-! Total count: 40970
+! Version: 2026-12-23 14:17:16(GMT+8)
+! Total count: 40976
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -21402,6 +21402,7 @@ zzzyk.com###Tinfo
 ||adorablecheese.org^
 ||adorableflag.com^
 ||adorableorchid.com^
+||adorableplate.me^
 ||adorableplate.org^
 ||adotone.com^$3p
 ||adp.cnki.net^
@@ -30168,6 +30169,7 @@ zzzyk.com###Tinfo
 ||joxgcqnnao.icu^
 ||joyfulharbor.com^
 ||joyousbead.biz^
+||joyouscanoe.mobi^
 ||joyouschalk.com^
 ||joyouscocoa.com^
 ||joyouspatch.com^
@@ -31206,6 +31208,7 @@ zzzyk.com###Tinfo
 ||liquidateliar.com^
 ||lirdawkin.com^
 ||lishuaibin.cn^
+||literate35.com^
 ||littlecdn.com^
 ||littlesun.net^
 ||litv.tv/library/comscore/
@@ -32022,6 +32025,7 @@ zzzyk.com###Tinfo
 ||metal-bitcoin.com/js/scroll1.js$script
 ||metal-bitcoin.com/libs/check.js$script
 ||metalbold.com^
+||metalplain.me^
 ||metauniverse88.com^
 ||metaversemolecule.com^
 ||metawelcome.com^
@@ -33619,6 +33623,7 @@ zzzyk.com###Tinfo
 ||pdweigee.com^
 ||pdxdxl.xyz^
 ||pdxubxc.cn^
+||pdzbn1oe3.com^
 ||pdzzjz.icu^
 ||peacefulbicycle.com^
 ||peacefulcello.com^
@@ -38763,6 +38768,7 @@ zzzyk.com###Tinfo
 ||w8n97pkzn6.com^
 ||w97nv5ibv4.com^
 ||w9cvyte89.com^
+||w9ogmsbey.com^
 ||w9p70nort.com^
 ||wa.kuwo.cn/lyrics/img/kwgg/
 ||wackighuqaposf.com^
