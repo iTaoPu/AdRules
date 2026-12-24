@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-24 14:25:48(GMT+8)
-! Total count: 40632
+! Version: 2026-12-24 23:46:51(GMT+8)
+! Total count: 40652
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -3099,6 +3099,8 @@ $websocket,domain=wap.yushuwu.cloud
 16888.com##.cardataclass
 168gamer.com,168gamer.net##.b_tad
 169bbs.com##.a_f
+169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
+169bbs.com##.wp[style="width:1200px;"]
 169bbs.com#$#hide-if-matches-xpath './/img[@style]/parent::a[contains(@href,"ads")]/ancestor::div[1]'
 16fan.com##.item-newad
 16rd.com###diy_ad_article_right IMG
@@ -20015,6 +20017,7 @@ zzzyk.com###Tinfo
 ||4gamers.com.tw/site/iframe-aols/
 ||4grqz7x6z3.com^
 ||4gtv.tv/4gTV_OTT.json
+||4h9jxsx97z.com^
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
@@ -20365,6 +20368,7 @@ zzzyk.com###Tinfo
 ||63007.com:82/haodxi.js
 ||637o.top^
 ||63ef.com^*.js
+||63wtvn4rt3.com^
 ||63ys.com/*/gct.js
 ||63ys.com/ggg/
 ||644446.com^
@@ -22959,6 +22963,7 @@ zzzyk.com###Tinfo
 ||blowlamp38.top^
 ||blowlamp65.com^
 ||blsenpg.cn^
+||bluebellpath.com^
 ||bluebellwillow.com^
 ||blueeyedblow.com^
 ||blueidea.com/js/ajs.js
@@ -23222,6 +23227,7 @@ zzzyk.com###Tinfo
 ||bruisedpaperworkmetre.com^
 ||brunchforher.com^
 ||brunettesir.com^
+||bs2c383zj3.com^
 ||bsanciv.top^
 ||bsbaswq.cn^
 ||bsdgjmy.com^
@@ -24510,6 +24516,7 @@ zzzyk.com###Tinfo
 ||copyrightaccesscontrols.com^
 ||copytweaks.com^
 ||copyvibes.com^
+||coralbrook.pro^
 ||coralcranes.com^
 ||coralrainbow.biz^
 ||coralreverie.com^
@@ -27508,6 +27515,7 @@ zzzyk.com###Tinfo
 ||gfblaghzk2.com^
 ||gfehmnq5e.com^
 ||gfh9j4wyub.com^
+||gfjfgl3cc6.com^
 ||gfnulonelb.com^
 ||gfrzzzx.cn^
 ||gfvip09at.com^
@@ -27866,6 +27874,8 @@ zzzyk.com###Tinfo
 ||greatkitten.biz^
 ||greatlyamid.com^
 ||greatnumeric.com^
+||greatroad.me^
+||greatroad.pro^
 ||grecingcloners.com^
 ||greedilyperky.com^
 ||greenet.cn^*_popu_$popup
@@ -32912,6 +32922,7 @@ zzzyk.com###Tinfo
 ||obstetrician36.com^
 ||obv3epx22d.com^
 ||obviouswait.com^
+||occ4gaa8on.com^
 ||oceanbot-steam.com^
 ||oceancloudhosts.com^$~xmlhttprequest
 ||ocs-pl.oktawave.com/v1/AUTH_*/Reklamy/$object-subrequest,domain=freedisc.pl|reseton.pl
@@ -33444,6 +33455,7 @@ zzzyk.com###Tinfo
 ||pdzbn1oe3.com^
 ||pdzzjz.icu^
 ||peacefulbicycle.com^
+||peacefulcandy.org^
 ||peacefulcello.com^
 ||peacefullimit.com^
 ||peacefulmanta.com^
@@ -34426,6 +34438,7 @@ zzzyk.com###Tinfo
 ||query50.com^
 ||questionate.com^
 ||quge66.com/jdjd/
+||quickangle.me^
 ||quickclover.com^
 ||quicklyedit.com^
 ||quicksandear.com^
@@ -34566,6 +34579,7 @@ zzzyk.com###Tinfo
 ||rabbitrifle.com^
 ||rabc1.iteye.com^
 ||rabuagc.cn^
+||raccoonrain.com^
 ||rackcdn.com/htv/banners/$domain=hanime.tv
 ||rackforstorage.com^
 ||radarcatalystmomentumindustries.com^
@@ -34722,6 +34736,7 @@ zzzyk.com###Tinfo
 ||relapse37.com^
 ||relationrest.com^
 ||releasepath.com^
+||reliablecandle.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -35559,7 +35574,9 @@ zzzyk.com###Tinfo
 ||shbear.com^*/ad/
 ||shboshbok.com^
 ||sheargovernor.com^
+||sheepheath.me^
 ||sheepplant.com^
+||sheeptulip.com^
 ||sheeroop.com^
 ||shejiben.com/common/libs/layer.js
 ||shejiben.com/common/widgets/ui/*zb.js
@@ -37358,6 +37375,7 @@ zzzyk.com###Tinfo
 ||treatment11.top^
 ||treatoceans.com^
 ||trebleperfect.com^$3p
+||treedrizzle.me^
 ||treetopwynn.cfd^
 ||trekrollresist.com^
 ||trektinyreproduce.com^
@@ -37632,6 +37650,7 @@ zzzyk.com###Tinfo
 ||u16d4beu5.com^
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
+||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
 ||u22088.com^
@@ -38257,6 +38276,7 @@ zzzyk.com###Tinfo
 ||violetdrizzle.mobi^
 ||violettrail.info^
 ||violettrail.pro^
+||violetwood.me^
 ||violoncello21.top^
 ||vip.luanren.com/data/*.gif
 ||vip.ludu319.com^$3p
