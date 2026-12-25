@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-25 05:22:35(GMT+8)
-! Total count: 40660
+! Version: 2026-12-25 14:30:02(GMT+8)
+! Total count: 40671
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19578,6 +19578,7 @@ zzzyk.com###Tinfo
 ||223qu6jnqv.com^
 ||224oztn8dq.com^
 ||22eo9qlbpt.com^
+||22fd5ve0x.com^
 ||22n5xlc6n0.com^
 ||22qcvn8hq.com^
 ||22svkcdbyp.com^
@@ -22257,6 +22258,7 @@ zzzyk.com###Tinfo
 ||ax1x.com/2020/06/14/NSoyHe.png
 ||ax1x.com^$domain=caibaojian.com|hktvyb.com|zzvips.com
 ||ax2t0u9ly.com^
+||ax2wocj1r.com^
 ||axbdlox.cn^
 ||axcdt.cn^
 ||axcdy.cn^
@@ -23668,6 +23670,7 @@ zzzyk.com###Tinfo
 ||cautiousfloor.com^
 ||cavalcade86.com^
 ||cavecurtain.com^
+||caveheath.pro^
 ||cavemoss.me^
 ||caxjro6f0.com^
 ||cayosunhairs.com^
@@ -24526,6 +24529,7 @@ zzzyk.com###Tinfo
 ||coralreverie.com^
 ||corbedpeckers.com^
 ||corgibeachday.com^
+||corkdesert.com^
 ||corkpeak.com^
 ||corksadly.com^
 ||corkscrew33.com^
@@ -24646,6 +24650,7 @@ zzzyk.com###Tinfo
 ||creative.141live.com/widgets/Spot/
 ||creative.myavlive.com^
 ||creativebloq.com^$csp=script-src-attr 'none'
+||creativebrass.org^
 ||creatorcherry.com^
 ||creatorpassenger.com^
 ||creatorsnote.com^
@@ -26802,6 +26807,7 @@ zzzyk.com###Tinfo
 ||ff.meikanguo.com^
 ||ff.psd8.com^
 ||ff.qichetansuo.com^
+||ff9nqlpgk.com^
 ||ffdm*.cc/dd.js
 ||ffdm2.cc/ht_cpc.js
 ||ffgpol.com^
@@ -27007,6 +27013,7 @@ zzzyk.com###Tinfo
 ||folha.uol.com.br/folha/furniture/paywall/$xmlhttprequest
 ||folha.uol.com.br/folha/furniture/paywall/loader.js$script
 ||folha.uol.com.br/paywall/js/$script
+||folkwtunqa.icu^
 ||followborder.com^
 ||followingbehold.com^
 ||fond-appointment.com^
@@ -29460,6 +29467,7 @@ zzzyk.com###Tinfo
 ||indusacta.com^
 ||indylhoppers.cfd^
 ||inequation23.com^
+||inevitable79.com^
 ||infamous-maximum.com^
 ||infamouscomer.com^
 ||infamousstream.com^
@@ -31375,6 +31383,7 @@ zzzyk.com###Tinfo
 ||lqjinx.xyz^
 ||lqvz7e4xa.com^
 ||lqweqk61qlih.click^
+||lrk5mekhb.com^
 ||lrlsrz.xyz^
 ||lrqpyhn.icu^
 ||lruqanolg.com^
@@ -34988,6 +34997,7 @@ zzzyk.com###Tinfo
 ||rorwdbuazjbxta.com^
 ||rosasyndic.com^
 ||roseincome.com^
+||rosespark.info^
 ||rotovator44.top^
 ||rottenray.com^
 ||rou.video/_next/static/chunks/pages/fuli-
@@ -40454,6 +40464,7 @@ zzzyk.com###Tinfo
 ||zkmnpnt4xg.com^
 ||zkn5zg8on.com^
 ||zknqll.icu^
+||zks7bnif2.com^
 ||zlatobryuga.link^
 ||zlbcxr.xyz^
 ||zlclgzs.cn^
