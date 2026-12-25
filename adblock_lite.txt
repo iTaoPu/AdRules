@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-25 14:30:02(GMT+8)
-! Total count: 40671
+! Version: 2026-12-25 23:50:38(GMT+8)
+! Total count: 40686
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -14775,6 +14775,8 @@ otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otomoto.*#?#[data-testid="financing-widget-simulator-entrypoint"]:has(span:has-text(reklama))
 otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-property-read Baxter.targeting.ad_title; override-property-read Baxter.targeting emptyObj;
 otzovik.com#$#abort-on-property-read Object.prototype.RtbBlockCreateWrapper
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 outlook.live.com###owaadbar
 outlook.live.com##.N3k7EN5vRGTrONWBPg250
 outlook.live.com##.__Microsoft_Owa_MessageListAds_ListView_templates_cs_x
@@ -20468,6 +20470,7 @@ zzzyk.com###Tinfo
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6mwc5wtep.com^
 ||6n2443d64.com^
 ||6n528aywi9.com^
 ||6o04ylee62.com^
@@ -24547,6 +24550,8 @@ zzzyk.com###Tinfo
 ||cosmicsculptor.com^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
+||cosmosstorm.mobi^
+||cosmosstorm.pro^
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
@@ -26669,6 +26674,7 @@ zzzyk.com###Tinfo
 ||fancydune.com^
 ||fancyotter.info^
 ||fancyotter.me^
+||fancyriver.me^
 ||fanegaswarman.com^
 ||fanfiktion.de/pics/*.gif$domain=fanfiktion.de
 ||fang.com/house/ajaxrequest/adverTlGet.
@@ -27222,6 +27228,7 @@ zzzyk.com###Tinfo
 ||funny-tooth.com^
 ||funnyangle.info^
 ||funnyangle.pro^
+||funnyaster.com^
 ||funnycocoa.biz^
 ||funnycocoa.info^
 ||funoverbored.com^
@@ -27869,6 +27876,7 @@ zzzyk.com###Tinfo
 ||grassfedsalmon.com^
 ||grassmoss.com^
 ||grassviolet.com^
+||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
@@ -28469,6 +28477,7 @@ zzzyk.com###Tinfo
 ||helpfulbottle.com^
 ||helpfulbrass.com^
 ||helpfulbrush.com^
+||helpfuldrum.com^
 ||helpfulgate.com^
 ||helpfulmaple.com^
 ||helpfulmusic.biz^
@@ -33417,6 +33426,7 @@ zzzyk.com###Tinfo
 ||pbeldhnbk.com^
 ||pbmp.ali213.net/js/
 ||pbo8y8igrp.com^
+||pbopfayp3.com^
 ||pbtsjh.xyz^
 ||pbuuzazvrw.com^
 ||pc-util.gamersky.com^
@@ -34338,6 +34348,7 @@ zzzyk.com###Tinfo
 ||qnipkk.xyz^
 ||qnpy8bumnc.com^
 ||qnsb.com/news/index.php?m=poster&
+||qnsp9xns4.com^
 ||qnvod.net/qna/
 ||qnw0cru1i5.com^
 ||qnywjs.buzz^
@@ -34754,6 +34765,7 @@ zzzyk.com###Tinfo
 ||relationrest.com^
 ||releasepath.com^
 ||reliablecandle.com^
+||reliablecherry.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -35940,6 +35952,7 @@ zzzyk.com###Tinfo
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
+||smoothoyster.me^
 ||smoothrose.com^
 ||smqg05dab.com^
 ||smqzj.com/seo.js
@@ -37964,6 +37977,8 @@ zzzyk.com###Tinfo
 ||usc8nll40.com^
 ||uscatherineaa.com^
 ||usefulblock.com^
+||usefulgate.biz^
+||usefulmetal.com^
 ||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
