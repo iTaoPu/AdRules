@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-26 22:59:52(GMT+8)
-! Total count: 40720
+! Version: 2026-12-27 04:13:12(GMT+8)
+! Total count: 40732
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -22493,6 +22493,7 @@ zzzyk.com###Tinfo
 ||bajielm.com^
 ||bakrathtfa.com^
 ||balanceddesert.com^
+||balancedgalaxy.com^
 ||balancedpasta.info^
 ||balancedtrail.pro^
 ||balanicextreat.com^
@@ -23612,6 +23613,7 @@ zzzyk.com###Tinfo
 ||cardmethod.com^
 ||careers.hotjar.com^
 ||carefulbasket.com^
+||carefulbasket.mobi^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
@@ -24210,6 +24212,7 @@ zzzyk.com###Tinfo
 ||cloudybarn.com^
 ||cloudylemon.pro^
 ||cloudylinen.biz^
+||cloudypasta.info^
 ||cloutypartim.com^
 ||cls.cn/v2/web/ad?
 ||clubic.com/assets/js/6f34f4c.js$script
@@ -26666,6 +26669,7 @@ zzzyk.com###Tinfo
 ||falcon.pixnet.net/ad/
 ||falconcave.com^
 ||falcondrizzle.mobi^
+||falconnight.com^
 ||fallaciousfifth.com^
 ||fallingshoals.com^
 ||faloo.com/ou/site/
@@ -27889,6 +27893,7 @@ zzzyk.com###Tinfo
 ||grandfatherguitar.com^
 ||grandkingdom.com^
 ||grandmatootsy.com^
+||grandzebra.me^
 ||granlite.com^
 ||grassfedsalmon.com^
 ||grassmoss.com^
@@ -27896,6 +27901,7 @@ zzzyk.com###Tinfo
 ||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
+||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
 ||gratefulmeadow.info^
@@ -27909,6 +27915,7 @@ zzzyk.com###Tinfo
 ||greasegarden.com^
 ||greasysquare.com^
 ||greatboard.info^
+||greatcello.com^
 ||greatchime.mobi^
 ||greatkitten.biz^
 ||greatlyamid.com^
@@ -30104,6 +30111,7 @@ zzzyk.com###Tinfo
 ||jokeconnate.com^
 ||jokerlulm.com^
 ||jollybelt.pro^
+||jollymarble.com^
 ||jollypine.biz^
 ||jollyspring.com^
 ||jollytestpartying.com^
@@ -35275,6 +35283,7 @@ zzzyk.com###Tinfo
 ||saladfuel.com^
 ||salary.xiao84.com^
 ||sales-frontier.com^$3p
+||salmonearth.com^
 ||salmonfin.com^
 ||salsacartel.com^
 ||saltsacademy.com^
@@ -36183,6 +36192,7 @@ zzzyk.com###Tinfo
 ||sparkbeach.me^
 ||sparkgoal.com^
 ||sparklingshelf.com^
+||sparksunset.org^
 ||sparoidgeneal.com^
 ||spathalwayward.com^
 ||spatula91.com^
@@ -37555,6 +37565,7 @@ zzzyk.com###Tinfo
 ||tuicool.com/images/upload/aliyun
 ||tuisong.baidu.com^
 ||tulipaspen.com^
+||tulipmaple.com^
 ||tulipstone.biz^
 ||tulipstone.info^
 ||tumbleicicle.com^
@@ -38959,6 +38970,7 @@ zzzyk.com###Tinfo
 ||wonderhsjnsd.com^
 ||wondering12.com^
 ||wondermakings.com^
+||woodcomet.com^
 ||woodfrost.info^
 ||woodsunset.com^
 ||woodsytenline.com^
