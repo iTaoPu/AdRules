@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-26 05:23:39(GMT+8)
-! Total count: 40700
+! Version: 2026-12-26 14:16:15(GMT+8)
+! Total count: 40706
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20853,6 +20853,7 @@ zzzyk.com###Tinfo
 ||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
+||95m7senopw.com^
 ||9613gwqee.com^
 ||962.net/show/all.js
 ||962.net/show/all_$script
@@ -20974,6 +20975,7 @@ zzzyk.com###Tinfo
 ||9wkvbvm90.com^
 ||9xf9qkz5.com^
 ||9xxne23lm.com^
+||9xya5lr3o.com^
 ||9ya.net/con/ad
 ||9ye.com/Files/Editor/ad/
 ||9yspkomgq.com^
@@ -24159,6 +24161,7 @@ zzzyk.com###Tinfo
 ||cleankettle.com^
 ||cleargarden.me^
 ||clearjersey.com^
+||clearkayak.me^
 ||clearparcel.info^
 ||clearparcel.me^
 ||clearparcel.pro^
@@ -25026,6 +25029,7 @@ zzzyk.com###Tinfo
 ||daffodilalder.com^
 ||daffodilforest.me^
 ||daffodilfrost.mobi^
+||daffodilheath.org^
 ||daffodilrock.mobi^
 ||daffytrainel.com^
 ||dafuhouse.com^
@@ -28580,6 +28584,7 @@ zzzyk.com###Tinfo
 ||hhff111222.com^
 ||hhplayer.com/cdn/fb.js
 ||hhttm.top^
+||hhv2yvch1v.com^
 ||hi.xiunm.cn^
 ||hi.xiunm.com^
 ||hi2gmx3e1.com^
@@ -28723,6 +28728,7 @@ zzzyk.com###Tinfo
 ||honestharbor.com^
 ||honestlysweetly.com^
 ||honeybulb.com^
+||honeymoon25.com^
 ||hongfachn.com^
 ||honglingjin.co.uk/wp-content/uploads/*-Homepage-Takeover-BG-
 ||hongmao39.top^
