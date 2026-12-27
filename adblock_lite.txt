@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-27 14:02:22(GMT+8)
-! Total count: 40745
+! Version: 2026-12-27 23:28:32(GMT+8)
+! Total count: 40757
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -314,6 +314,7 @@
 ###windlocation
 ###wp > .V-video-float
 ###wp > .V-videoFloat
+###wrapA .ad-banner
 ###wrapperBlocker
 ###xinnxi
 ###xqad
@@ -1331,7 +1332,6 @@
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="/dasp.php?a="]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[onclick*="棋牌"]
@@ -2375,13 +2375,6 @@ $websocket,domain=wap.yushuwu.cloud
 /images/bettilt*.png^$domain=pobre.wtf
 /images/content/1436/*$domain=chineseinla.com
 /images/friend/*.webp?$domain=pornbest.org|pornlulu.com
-/images/masha*.gif
-/images/masha*.png
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /images/ta1234.js
 /img.akubebas.com^$image,script,domain=indoxx1.show
 /img/91/*_1280_
@@ -21608,6 +21601,8 @@ zzzyk.com###Tinfo
 ||airyfalcon.info^
 ||airygarden.com^
 ||airyorchid.com^
+||airypotato.me^
+||airypotato.org^
 ||airyturtle.me^
 ||aisixiang.com/images/*-20
 ||aisnj.cn^
@@ -23122,6 +23117,7 @@ zzzyk.com###Tinfo
 ||bouncybowl.info^
 ||bouncycircle.biz^
 ||bouncyflame.com^
+||bouncyhoney.mobi^
 ||bouncykayak.com^
 ||bouncymango.com^
 ||bouncyproperty.com^
@@ -27153,6 +27149,7 @@ zzzyk.com###Tinfo
 ||freezingbuilding.com^
 ||frequentflesh.com^
 ||freshacceleronparalleldynamics.net^
+||freshalpaca.com^
 ||freshcoffee.info^
 ||freshcoffee.pro^
 ||freshet40.top^
@@ -28447,6 +28444,7 @@ zzzyk.com###Tinfo
 ||healflowers.com^
 ||healthylark.biz^
 ||healthylark.info^
+||healthyoyster.pro^
 ||healthypapaya.pro^
 ||hearinglizards.com^
 ||heartbreakingmind.com^
@@ -31208,6 +31206,7 @@ zzzyk.com###Tinfo
 ||ll.hudong.com^
 ||ll.ibiqiuge.com/m.js
 ||ll4d0puaa2.com^
+||llamabamboo.pro^
 ||llamavoice.com^
 ||llaxl.com^
 ||llc9tfy4r.com^
@@ -31760,6 +31759,8 @@ zzzyk.com###Tinfo
 ||maraywreath.com^
 ||marble-delta-cdn-51.workers.dev^
 ||marblediscussion.com^
+||marblemoon.info^
+||marblemoon.pro^
 ||marblemoss.info^
 ||marginoboles.com^
 ||margueritenice.com^
@@ -31776,6 +31777,7 @@ zzzyk.com###Tinfo
 ||marketrealist.com/3:$subdocument,domain=marketrealist.com
 ||marketspiders.com^
 ||marlowdocs.website^
+||marmotcave.com^
 ||marmotwillow.me^
 ||marmotwillow.org^
 ||marmotwind.com^
@@ -33779,6 +33781,7 @@ zzzyk.com###Tinfo
 ||playfulcabin.pro^
 ||playfulglove.com^
 ||playfulharbor.info^
+||playfulpepper.com^
 ||playfulriver.com^
 ||playstats.v.duowan.com^
 ||plbs9k.icu^
@@ -33866,6 +33869,7 @@ zzzyk.com###Tinfo
 ||pop.billionuploads.com/ppp/$popup
 ||pop.wioau.com^$3p
 ||pop800.com^$third-party
+||popailhncb.icu^
 ||popinacmolpe.com^
 ||popliquids.com^
 ||popmixradio.com^
@@ -34815,6 +34819,7 @@ zzzyk.com###Tinfo
 ||reliablepapaya.com^
 ||reliableparrot.biz^
 ||reliableparrot.tech^
+||reliableraven.pro^
 ||reluctance58.com^
 ||remainder22.com^
 ||remainder38.com^
@@ -35004,6 +35009,7 @@ zzzyk.com###Tinfo
 ||rlr1ubj9u.com^
 ||rltwz2cmo.com^
 ||rlvyrr.icu^
+||rm6e90ktz.com^
 ||rmhfrtnd.com^$3p
 ||rmhfrtnd.com^$third-party
 ||rmt827wgr.com^
@@ -35651,6 +35657,7 @@ zzzyk.com###Tinfo
 ||sheargovernor.com^
 ||sheepheath.me^
 ||sheepplant.com^
+||sheepsea.com^
 ||sheeptulip.com^
 ||sheeroop.com^
 ||shejiben.com/common/libs/layer.js
@@ -36122,6 +36129,8 @@ zzzyk.com###Tinfo
 ||solidmeadow.biz^
 ||solidmeadow.org^
 ||solidsub.com^
+||solidvalley.me^
+||solidvalley.pro^
 ||solisnote.study^
 ||solitaire47.com^
 ||solitaire50.top^
@@ -38133,6 +38142,7 @@ zzzyk.com###Tinfo
 ||v1.phb123.com^
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
+||v15j7fju9.com^
 ||v1gyb.xyz^
 ||v2.dakang-energy.com^
 ||v2.gdt.qq.com^
@@ -38654,6 +38664,7 @@ zzzyk.com###Tinfo
 ||warlessstarved.com^
 ||warmafterthought.com^
 ||warmbird.mobi^
+||warmcoyote.com^
 ||warmflag.me^
 ||warmflag.pro^
 ||warmiris.com^
@@ -39022,6 +39033,7 @@ zzzyk.com###Tinfo
 ||wpsxwkz.com^
 ||wpwpquse.cn^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqdro6us.icu^
 ||wqdwork.com^
 ||wqnggnse.fun^
