@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-27 23:28:32(GMT+8)
-! Total count: 40757
+! Version: 2026-12-28 04:48:17(GMT+8)
+! Total count: 40762
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -21377,6 +21377,7 @@ zzzyk.com###Tinfo
 ||adorablebonnet.biz^
 ||adorablecheese.org^
 ||adorableflag.com^
+||adorablemitten.pro^
 ||adorableorchid.com^
 ||adorableplate.me^
 ||adorableplate.org^
@@ -21600,6 +21601,7 @@ zzzyk.com###Tinfo
 ||airsick32.com^
 ||airyfalcon.info^
 ||airygarden.com^
+||airymanta.com^
 ||airyorchid.com^
 ||airypotato.me^
 ||airypotato.org^
@@ -23845,6 +23847,7 @@ zzzyk.com###Tinfo
 ||certaincactus.com^
 ||certainchair.com^
 ||certainlyyum.com^
+||certainmarble.com^
 ||certainmoss.com^
 ||certainpapaya.pro^
 ||certainradish.com^
@@ -26516,6 +26519,7 @@ zzzyk.com###Tinfo
 ||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentbrass.com^
+||excellentlion.mobi^
 ||excellentrobin.com^
 ||excellentwave.me^
 ||exceptlone.com^
@@ -32299,6 +32303,7 @@ zzzyk.com###Tinfo
 ||msite.baidu.com^
 ||msn.ynet.com/c/tj_comm.js
 ||msn5vg8em.com^
+||msrg1wh3k.com^
 ||mssdhde.cn^
 ||mssdk.volces.com^
 ||mssjxgfk.gos.autoplus.fr^$script
