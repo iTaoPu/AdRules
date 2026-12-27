@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-27 04:13:12(GMT+8)
-! Total count: 40732
+! Version: 2026-12-27 14:02:22(GMT+8)
+! Total count: 40745
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19488,6 +19488,7 @@ zzzyk.com###Tinfo
 ||1k2uh20wr.com^
 ||1kanz.cn^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1ketang.com/Runtime/js/play
 ||1ko8eg0c4.com^
 ||1l1.cc^
@@ -23186,6 +23187,7 @@ zzzyk.com###Tinfo
 ||bravecoral.com^
 ||bravefork.com^
 ||bravejersey.mobi^
+||bravezebra.pro^
 ||brazilprocyon.com^
 ||brb3mb25zg.com^
 ||breadbalance.com^
@@ -23550,6 +23552,7 @@ zzzyk.com###Tinfo
 ||calmcactus.pro^
 ||calmjacket.com^
 ||calmlydagesh.com^
+||calmorchid.info^
 ||calmstudent.com^
 ||calvarycards.com^
 ||calypsocapsule.com^
@@ -24177,6 +24180,7 @@ zzzyk.com###Tinfo
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverdonut.pro^
+||cleverflame.pro^
 ||click.googleanalytics.com^
 ||click.oneplus.cn^
 ||click.taobao.com^$popup,domain=steamcn.com
@@ -28528,6 +28532,7 @@ zzzyk.com###Tinfo
 ||heoddikvdm.com^
 ||heparinspirol.com^
 ||heptagon54.com^
+||heqghz3kw.com^
 ||herculean57.com^
 ||herogame.com^$subdocument,domain=gamer.com.tw
 ||heroinepro.com^
@@ -28640,6 +28645,7 @@ zzzyk.com###Tinfo
 ||histats.com^$third-party
 ||histock.tw/ad/
 ||histogram33.com^
+||historical18.com^
 ||historicalbeam.com^
 ||historytrade.com^
 ||hitime5.com/skin/css/*.js
@@ -32554,8 +32560,10 @@ zzzyk.com###Tinfo
 ||nearinasmuch.com^
 ||nearlyfooeyminus.com^
 ||neatbadger.com^
+||neatbasket.info^
 ||neatbread.com^
 ||neatcosmos.com^
+||neatjacket.com^
 ||neatpiano.com^
 ||neatpine.com^
 ||neatrule.com^
@@ -34500,6 +34508,7 @@ zzzyk.com###Tinfo
 ||quge66.com/jdjd/
 ||quickangle.me^
 ||quickclover.com^
+||quickflax.com^
 ||quicklyedit.com^
 ||quicksandear.com^
 ||quicktattoo.com^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
@@ -34635,6 +34644,7 @@ zzzyk.com###Tinfo
 ||rabbitbreath.com^
 ||rabbitcloud.info^
 ||rabbitplant.com^
+||rabbitpond.mobi^
 ||rabbitquartz.com^
 ||rabbitrifle.com^
 ||rabc1.iteye.com^
@@ -34796,6 +34806,7 @@ zzzyk.com###Tinfo
 ||relapse37.com^
 ||relationrest.com^
 ||releasepath.com^
+||reliablebrick.com^
 ||reliablecandle.com^
 ||reliablecherry.com^
 ||reliablecrown.com^
@@ -35943,6 +35954,7 @@ zzzyk.com###Tinfo
 ||slinksuggestion.com^
 ||slipsolidly.com^
 ||slit.cn/slimages/
+||slm8e8bqh.com^
 ||slonlyuse.shop^
 ||slopesoap.com^
 ||slothaster.com^
@@ -37738,6 +37750,7 @@ zzzyk.com###Tinfo
 ||u55011.com^
 ||u62x055tr.com^
 ||u67qpnaexu.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
