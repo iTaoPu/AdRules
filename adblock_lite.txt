@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-28 14:59:39(GMT+8)
-! Total count: 40769
+! Version: 2026-12-29 03:15:40(GMT+8)
+! Total count: 40800
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -20954,6 +20954,7 @@ zzzyk.com###Tinfo
 ||9rkh7nbaj.com^
 ||9s3g5vd8or.com^
 ||9sgckbc7e.com^
+||9skt5zqres.com^
 ||9soefyenw.com^
 ||9t9r2tkr9.com^
 ||9tata.com/js/Rand.js
@@ -21520,6 +21521,7 @@ zzzyk.com###Tinfo
 ||aggromiler.com^
 ||agileformer.com^
 ||agogo.tv/images//uploads/ad/
+||agonizingenthusiasm.com^
 ||agonyshark.com^
 ||agossuoeach.com^
 ||agreeablearch.com^
@@ -21845,6 +21847,7 @@ zzzyk.com###Tinfo
 ||amusedlotus.com^
 ||amusedradish.com^
 ||amusedrock.info^
+||amusedstone.com^
 ||amusedstudent.com^
 ||amusementmorning.com^
 ||amusingarmorycomment.com^
@@ -22246,6 +22249,7 @@ zzzyk.com###Tinfo
 ||awarealley.com^
 ||awarebeam.mobi^
 ||awarecrown.com^
+||awarehill.mobi^
 ||awareroad.info^
 ||awaretomato.com^
 ||awcecrod.com^
@@ -22495,6 +22499,7 @@ zzzyk.com###Tinfo
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
+||balancedrose.com^
 ||balancedtrail.pro^
 ||balanicextreat.com^
 ||balcnzwmsjrbjs.com^
@@ -22737,10 +22742,10 @@ zzzyk.com###Tinfo
 ||beephone.com.tw/ad-yahoo.php
 ||beetleaurora.mobi^
 ||beetleaurora.org^
+||beetleflower.info^
 ||beewhispering.com^
 ||befitkersey.com^
 ||beginnerpancake.com^
-||begluctahua.com^
 ||begonia20.com^
 ||begreendiduce.cfd^
 ||beigekismat.com^
@@ -23196,6 +23201,7 @@ zzzyk.com###Tinfo
 ||breakfastboat.com^
 ||breakpoint2024.net^
 ||breedsmuteexams.com^
+||breezequartz.com^
 ||breezybamboo.com^
 ||breezybright.com^
 ||breezyfoam.pro^
@@ -23298,6 +23304,8 @@ zzzyk.com###Tinfo
 ||bu1.vvvdj.com^
 ||bubblessudsman.com^
 ||bubblyaction.com^
+||bubblybook.biz^
+||bubblybook.mobi^
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
 ||bubblyharbor.com^
@@ -24744,6 +24752,7 @@ zzzyk.com###Tinfo
 ||cslpf.cn^
 ||csnsqykc0.com^
 ||csom844jkc.com^
+||csowgaef7f.com^
 ||cspb1.5w5w.com^
 ||css-load.com/media/*/www.dogdrip.net/
 ||css-load.com^
@@ -25045,6 +25054,7 @@ zzzyk.com###Tinfo
 ||daffodilfrost.mobi^
 ||daffodilheath.org^
 ||daffodilrock.mobi^
+||daffodilspruce.mobi^
 ||daffytrainel.com^
 ||dafuhouse.com^
 ||dagobasaspasia.com^
@@ -25377,6 +25387,7 @@ zzzyk.com###Tinfo
 ||dianying-1304791696.cos.ap-shanghai.myqcloud.com^
 ||dianyingim.com/statics/recommend/
 ||diaoyu123.com/cpro/show.js
+||diaulicpinguin.cyou^
 ||dibaiweiai.com^
 ||dicancele.fun^
 ||dicecandies.com^
@@ -25802,6 +25813,7 @@ zzzyk.com###Tinfo
 ||duier.top^
 ||duiwai.baidu.com^
 ||dukwznn0x.com^
+||dulcelykankie.com^
 ||dunanscastle.org^
 ||duo*.top/Runtime/js/psData.js
 ||duodada.com/Tpl/default/system.js
@@ -26006,6 +26018,7 @@ zzzyk.com###Tinfo
 ||eastmoney.com/trade/fundfavortonglan.
 ||eastmoney.com/trade/hqb_hq.html
 ||easyai.tech/wp-content/uploads/*-576x1024.
+||easyearth.biz^
 ||easyicon.net/gg2019/
 ||easyliao.com^$third-party
 ||easystone.pro^
@@ -27156,6 +27169,7 @@ zzzyk.com###Tinfo
 ||frequentflesh.com^
 ||freshacceleronparalleldynamics.net^
 ||freshalpaca.com^
+||freshcheese.pro^
 ||freshcoffee.info^
 ||freshcoffee.pro^
 ||freshet40.top^
@@ -27224,7 +27238,6 @@ zzzyk.com###Tinfo
 ||ftqn9wedv.com^
 ||ftrgpdecexhzto.com^
 ||fu9v9kac4f.com^
-||fudbonze.com^
 ||fuddledsospiro.com^
 ||fuelinspector.com^
 ||fuentekj.com^
@@ -27537,7 +27550,6 @@ zzzyk.com###Tinfo
 ||gentags.net^
 ||gentlecork.com^
 ||gentleplant.com^
-||gentrycheaper.com^
 ||geo.yahoo.com^
 ||geoparker.net^
 ||geotmt.com^$3p
@@ -27896,6 +27908,7 @@ zzzyk.com###Tinfo
 ||granbbkzs3.com^
 ||grandband.biz^
 ||grandband.pro^
+||grandbonsai.com^
 ||grandbook.pro^
 ||grandcomms.cn^
 ||grandfatherguitar.com^
@@ -28117,6 +28130,7 @@ zzzyk.com###Tinfo
 ||gumgo.cn^$3p
 ||gummy-debt.com^
 ||gun2v2neoo.com^
+||gundieembowed.com^
 ||gunmi.cn^$3p
 ||gunwale68.top^
 ||guoguoks.com/1.
@@ -28214,6 +28228,7 @@ zzzyk.com###Tinfo
 ||h27aq0mc6.com^
 ||h2ji5.xyz^
 ||h2m1op6zw.com^
+||h2qusyzac3.com^
 ||h2tcbox.baidu.com^
 ||h32rbpk7ne.com^
 ||h40q9nv18.com^
@@ -28729,6 +28744,7 @@ zzzyk.com###Tinfo
 ||hoamt60fa.com^
 ||hocgeese.com^
 ||hochi.news^$csp=script-src-attr 'none'
+||hoeishbniy.icu^
 ||hoggiesatieno.com^
 ||hogtiesturret.com^
 ||hohmanrtit.com^
@@ -30502,6 +30518,7 @@ zzzyk.com###Tinfo
 ||ke8me98qh.com^
 ||kebi1.top^
 ||ked61ojxow.com^
+||kedbowing.cyou^
 ||keenalto.com^
 ||keenlamp.com^
 ||keennight.com^
@@ -31420,6 +31437,7 @@ zzzyk.com###Tinfo
 ||lpasdfgwer.com^
 ||lpdm1k14h.com^
 ||lpeolfa.top^
+||lpiiqi.cn^
 ||lpjxzs.com^
 ||lpl.qq.com/*/data/LOL_MATCH2_NEWS_RECOMMEND_*_INFO.js
 ||lpmzt.cn^
@@ -32177,6 +32195,7 @@ zzzyk.com###Tinfo
 ||moderndish.me^
 ||modernmoth.com^
 ||modestblock.com^
+||modestrabbit.com^
 ||modularmental.com^
 ||moduletmeowed.cyou^
 ||modulooften.com^
@@ -32530,6 +32549,7 @@ zzzyk.com###Tinfo
 ||naturalloaf.pro^
 ||naturalotter.info^
 ||naturalotter.me^
+||naturaloval.com^
 ||naturalstorm.info^
 ||naturaltoast.com^
 ||nauseated06.com^
@@ -32914,6 +32934,7 @@ zzzyk.com###Tinfo
 ||nvbrfj.icu^
 ||nvgst8gvjy.com^
 ||nvsheng.com/js/gg.js
+||nw5di44rrt.com^
 ||nweon.com/wp-content/repo/ad/
 ||nwera.xyz^
 ||nwhdrmll9l.com^
@@ -33535,6 +33556,7 @@ zzzyk.com###Tinfo
 ||peacefulcandy.me^
 ||peacefulcandy.org^
 ||peacefulcello.com^
+||peacefulfrost.com^
 ||peacefullimit.com^
 ||peacefulmanta.com^
 ||peacefulmesh.com^
@@ -33693,6 +33715,7 @@ zzzyk.com###Tinfo
 ||pigeonkit.com^
 ||pigeonsetc.com^
 ||pigmentpaper.com^
+||pikeletvaunts.com^
 ||pileevery.com^
 ||pilesteroidprogramming.com^
 ||pileugh.com^
@@ -33873,6 +33896,7 @@ zzzyk.com###Tinfo
 ||polyfill-js.cn^
 ||polygon.com/fetch/next/mural/
 ||polygon58.top^
+||pondsunset.com^
 ||poontown.net/Webservices/jsParseLinks.aspx$script,third-party
 ||poontown.net/visitScript/$script,third-party
 ||poorlylift.com^
@@ -33900,6 +33924,7 @@ zzzyk.com###Tinfo
 ||portiasaigon.com^
 ||pos.baidu.com^
 ||pos23t6jw.com^
+||posablebrawlie.com^
 ||poshentry.com^
 ||positiveankle.com^
 ||positivebonnet.info^
@@ -33950,7 +33975,6 @@ zzzyk.com###Tinfo
 ||practitioner23.com^
 ||prankubg.com^
 ||prdohgp.cn^
-||prebidpici.com^
 ||preciousplanes.com^
 ||precipice55.com^
 ||precisear.com^
@@ -34021,6 +34045,7 @@ zzzyk.com###Tinfo
 ||proginn.com/cms/10000/
 ||prognosiscoloredpractical.com^
 ||programmer-club.com.tw/images/uuu/
+||project1service.com^
 ||prokyrn.icu^
 ||prologue23.com^
 ||promiseair.com^
@@ -35449,7 +35474,6 @@ zzzyk.com###Tinfo
 ||script.banstex.com/script/
 ||script.wikia.nocookie.net/fandom-ae-assets/odyssey/ad-engine/$script,domain=fandom.com
 ||scriptcat.org/api/*/advertise?
-||scrivantath.com^
 ||scrivencaccias.com^
 ||scrollpushyfar.com^
 ||scrollservice.com^
@@ -35714,6 +35738,7 @@ zzzyk.com###Tinfo
 ||shinybead.info^
 ||shinybloom.me^
 ||shinybook.mobi^
+||shinycreated.com^
 ||shinydawn.com^
 ||shinypond.com^
 ||shinysail.com^
@@ -35787,6 +35812,7 @@ zzzyk.com###Tinfo
 ||siaembraid.com^
 ||siatenidantic.com^
 ||siccityrisings.cyou^
+||sickice.com^
 ||sicknessbeggingnutty.com^
 ||sicksmash.com^
 ||siderain.com^
@@ -36014,6 +36040,7 @@ zzzyk.com###Tinfo
 ||smokestallyho.com^
 ||smoothalmond.biz^
 ||smoothalmond.mobi^
+||smoothangle.com^
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
@@ -36588,6 +36615,7 @@ zzzyk.com###Tinfo
 ||strivesquirrel.com^
 ||strokesystem.com^
 ||stronganise.me^
+||strongbonsai.com^
 ||strongcork.com^
 ||strongercity.com^
 ||stronglark.com^
@@ -37397,6 +37425,7 @@ zzzyk.com###Tinfo
 ||totoabalyric.com^
 ||toucanmaple.biz^
 ||toucanmaple.pro^
+||toucanstar.org^
 ||touchyjewed.com^
 ||touchywires.com^
 ||touimg.com/u/20200306/12094716.gif
@@ -37922,7 +37951,6 @@ zzzyk.com###Tinfo
 ||unbecominghall.com^
 ||unbecominglamp.com^
 ||unboltsecole.com^
-||unburntbourses.com^
 ||uncodedsmoothy.com^
 ||uncommonpantry.com^
 ||uncoveredexpert.com^
@@ -38691,6 +38719,7 @@ zzzyk.com###Tinfo
 ||washbanana.com^
 ||washwayrefool.com^
 ||watchcolleague.com^
+||watchful-beyond.com^
 ||waterfall33.com^
 ||waterfall90.top^
 ||waterfallalder.com^
@@ -39065,7 +39094,6 @@ zzzyk.com###Tinfo
 ||wrpsouf.cn^
 ||wrsy5mdrj1.com^
 ||wrth.cn^
-||wrybillacca.com^
 ||ws.wenshenxiu.com^
 ||ws9jdpz802.com^
 ||wsa1ov5uo.com^
@@ -40257,6 +40285,7 @@ zzzyk.com###Tinfo
 ||zacff.com^
 ||zahrvfbd*.xyz^
 ||zaiceyjjqq.com^
+||zaididingy.info^
 ||zailet.com^
 ||zaiyuanyqq.com^
 ||zakahbldr.com^
@@ -40264,6 +40293,7 @@ zzzyk.com###Tinfo
 ||zanghaihua.org/js/
 ||zangraikri.com^
 ||zangtankqq.com^
+||zanjerogisant.com^
 ||zapasizzard.com^
 ||zaqlovh*.xyz^
 ||zaqptv2bo.xyz^
@@ -40539,6 +40569,7 @@ zzzyk.com###Tinfo
 ||zither89.com^
 ||ziwl05nrf1.com^
 ||ziyuanm.com/js/g11.js
+||zizitreboant.cyou^
 ||zj-yxw.com^
 ||zj5mqsb06x.com^
 ||zj7coeb5i.com^
