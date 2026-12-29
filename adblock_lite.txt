@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-29 03:15:40(GMT+8)
-! Total count: 40800
+! Version: 2026-12-29 15:26:17(GMT+8)
+! Total count: 40818
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -13569,6 +13569,8 @@ miercn.com##.ad_list
 miercn.com##.color-box
 miercn.com##.hongbao
 miercn.com##.show-img-box
+mikanani.me###an-list + div[style="margin-top: 10px; margin-bottom: -10px;"]
+mikanani.me##.yz-home__ad
 mikanani.me##a[href][onclick*="'ad'"] > img[src^="/images/Masha/"]
 milfcaps.com##.footer-ad-all, .header-ad-all, .top-bar-ll, .wpst-xitem
 milfcaps.com#$#prevent-listener /click|load/ puURLstrpcht
@@ -20631,6 +20633,7 @@ zzzyk.com###Tinfo
 ||7scs.com/Public/img/list-
 ||7tbs5iz3q6.com^
 ||7tshsz6k1.com^
+||7tze4m2zx.com^
 ||7u7jwonbf.com^
 ||7ue931y0gn.com^
 ||7usgqu07mk.com^
@@ -21924,6 +21927,7 @@ zzzyk.com###Tinfo
 ||anqv97upx.com^
 ||antdv.com/kaikeb
 ||antdv.com/yideng
+||antelopebranch.com^
 ||antelopespice.com^
 ||antheaceliacd.com^
 ||antiadblockcore.com^$third-party
@@ -22256,6 +22260,7 @@ zzzyk.com###Tinfo
 ||awdc6.com^
 ||awej1m7rwu.com^
 ||awesomedahlia.com^
+||awesomegarden.mobi^
 ||awesomemusic.org^
 ||awesomeoval.info^
 ||awesomeoval.me^
@@ -22779,6 +22784,7 @@ zzzyk.com###Tinfo
 ||bestboundary.com^
 ||bestdahlia.com^
 ||beste1.icu^
+||besteagle.info^
 ||bestpush.pconline.com.cn^
 ||bestqikan.com/static/js/swt.js
 ||bestshoesboot.com^
@@ -23628,6 +23634,7 @@ zzzyk.com###Tinfo
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
+||carefulmeadow.info^
 ||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
@@ -24929,6 +24936,7 @@ zzzyk.com###Tinfo
 ||d1oxccu2k3w6jx.cloudfront.net^$script
 ||d1pmhihatyvp1k.cloudfront.net^
 ||d1q4x2p7t0gq14.cloudfront.net^
+||d1w62cjqn.com^
 ||d2.sina.com.cn^$object,script
 ||d2.yingyongge.com/*?*&$subdocument
 ||d20903hof2l33q.cloudfront.net^
@@ -27142,6 +27150,7 @@ zzzyk.com###Tinfo
 ||fraction05.com^
 ||fracture46.com^
 ||fragment.firefoxchina.cn/html/
+||fragrance96.com^
 ||frailfruit.com^
 ||frame.enet.com.cn/a.php
 ||framebanana.com^
@@ -27169,6 +27178,7 @@ zzzyk.com###Tinfo
 ||frequentflesh.com^
 ||freshacceleronparalleldynamics.net^
 ||freshalpaca.com^
+||freshcheese.mobi^
 ||freshcheese.pro^
 ||freshcoffee.info^
 ||freshcoffee.pro^
@@ -28745,6 +28755,7 @@ zzzyk.com###Tinfo
 ||hocgeese.com^
 ||hochi.news^$csp=script-src-attr 'none'
 ||hoeishbniy.icu^
+||hoeishbniy.top^
 ||hoggiesatieno.com^
 ||hogtiesturret.com^
 ||hohmanrtit.com^
@@ -30857,6 +30868,7 @@ zzzyk.com###Tinfo
 ||l6h17ybxe.com^
 ||l7n5uc7at.com^
 ||l80ays.com^
+||l83ag8vxw.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
 ||l9moubljmc.com^
@@ -32192,6 +32204,7 @@ zzzyk.com###Tinfo
 ||mobzon.ru/adbp/adbp.js
 ||mockingeduardo.com^
 ||modern-oven.com^
+||modernanise.pro^
 ||moderndish.me^
 ||modernmoth.com^
 ||modestblock.com^
@@ -33334,6 +33347,7 @@ zzzyk.com###Tinfo
 ||oyksoft.com/assets/images/*.gif
 ||oyksoft.com/show/b.
 ||oysdzwzivk.com^
+||oystergrass.pro^
 ||oyxp.xyz^
 ||oyysbc.xyz^
 ||oyz61nhz8.com^
@@ -33386,6 +33400,7 @@ zzzyk.com###Tinfo
 ||p5y45sk1v3.com^
 ||p66jed4iv.com^
 ||p6kw8oizo.com^
+||p6p5ux6ki.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
@@ -33603,6 +33618,7 @@ zzzyk.com###Tinfo
 ||perfectalmond.mobi^
 ||perfectalto.com^
 ||perfectfetch.com^
+||perfectlark.pro^
 ||performanceingredientgoblet.com^
 ||perfumedsecret.com^
 ||pergerbil.com^
@@ -38339,6 +38355,7 @@ zzzyk.com###Tinfo
 ||vhjjbdxycpdfrg.com^
 ||vhjxrj.xyz^
 ||vhk1icmps.com^
+||vhmrgc9ve.com^
 ||vhsutpgui.xyz^
 ||vhulan.com^
 ||vhutitpu.icu^
@@ -40651,6 +40668,7 @@ zzzyk.com###Tinfo
 ||zosteralatency.com^
 ||zotcjeig.xyz^
 ||zotdqyanon.icu^
+||zotduwunoc.icu^
 ||zoukankan.com^$csp=script-src 'self' * 'unsafe-eval'
 ||zouqiuyyds.com^
 ||zowieamid.com^
