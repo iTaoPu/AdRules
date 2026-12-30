@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-31 01:11:21(GMT+8)
-! Total count: 40902
+! Version: 2026-12-31 06:15:35(GMT+8)
+! Total count: 40906
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -23689,6 +23689,7 @@ zzzyk.com###Tinfo
 ||caringhill.pro^
 ||caringmango.pro^
 ||caringmink.com^
+||caringpearl.com^
 ||caringsnow.com^
 ||caringyarn.pro^
 ||caringzinc.com^
@@ -23717,6 +23718,7 @@ zzzyk.com###Tinfo
 ||caskcabinetsnow.com^
 ||casserole59.top^
 ||casualcitrus.biz^
+||casuallotus.com^
 ||casualphysics.com^
 ||casualviolet.com^
 ||casualyarn.com^
@@ -28370,6 +28372,7 @@ zzzyk.com###Tinfo
 ||handsomelythumb.com^
 ||handsomeyam.com^
 ||handyalloy.info^
+||handybonsai.com^
 ||handybottle.com^
 ||handyfield.com^
 ||handyfireman.com^
@@ -35155,6 +35158,7 @@ zzzyk.com###Tinfo
 ||robustlamp.com^
 ||robustloaf.com^
 ||robustoval.com^
+||robustspice.mobi^
 ||robustwillow.org^
 ||rockagainst.com^
 ||rockradio.com^*/blockadblock-$script,domain=rockradio.com
