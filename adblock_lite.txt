@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-30 00:38:39(GMT+8)
-! Total count: 40849
+! Version: 2026-12-30 14:52:13(GMT+8)
+! Total count: 40867
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -10286,6 +10286,7 @@ ghxi.com##.ad_single_12
 ghxi.com##.entry-content > div[style^="position:"]
 ghxi.com##.widget_html_ad + div[style]
 ghxi.com##.wpcom_ad_wrap:style(position: absolute !important; left: -3000px !important;)
+ghxi.com##DIV[style='padding: 10px; position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 99; background-color: rgb(204, 68, 68); color: rgb(255, 255, 255);']
 ghxi.com##a[href^="https://www.aipyaipy.com/"]
 ghxi.com##div[style^="padding:10px;position: fixed;bottom: 0;left: 0;right:0;z-index"]
 ghxi.com#@#.social-item
@@ -15694,6 +15695,7 @@ riftbound.gg#$#event-override message rewrite /_as_res/ data /_as_req$/ _as_res
 right.com.cn###hd > div.wp > div.hdc > h2 img.boardlogo
 right.com.cn##.wp > .a_t:has(> table > tbody > tr > td > .adsbygoogle)
 right.com.cn##a[href^="https://jd.dangbei.com/"]
+right.com.cn##body > #enshan_grid_wrap
 right.com.cn#@##sitefocus.focus
 rireetchansons.fr###popins
 rireetchansons.fr###upsell
@@ -21390,6 +21392,7 @@ zzzyk.com###Tinfo
 ||adolescentewe.com^
 ||adorableanger.com^
 ||adorableattention.com^
+||adorablebagel.com^
 ||adorablebass.com^
 ||adorablebonnet.biz^
 ||adorablecheese.org^
@@ -21689,6 +21692,7 @@ zzzyk.com###Tinfo
 ||alertbread.me^
 ||alertcitrus.com^
 ||alertkayak.com^
+||alertpearl.com^
 ||alexa.cn/upfile/images/
 ||alexanbelen.com^
 ||alfpair.com^
@@ -22515,6 +22519,7 @@ zzzyk.com###Tinfo
 ||baj.fanwenzhan.com^
 ||bajielm.com^
 ||bakrathtfa.com^
+||balancedaura.org^
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
@@ -23657,6 +23662,7 @@ zzzyk.com###Tinfo
 ||carefulwater.com^
 ||carexpert.com.tw/wp-content/uploads/*800x90.
 ||caringalloy.com^
+||caringcafe.info^
 ||caringcast.com^
 ||caringcereal.com^
 ||caringcoyote.com^
@@ -26495,6 +26501,7 @@ zzzyk.com###Tinfo
 ||etherealripple.com^
 ||ethicalads.io^
 ||etienlw.top^
+||etiquette33.com^
 ||etjkljs.beauty^
 ||etlanaberez.fun^
 ||etqu.cn^
@@ -32234,6 +32241,7 @@ zzzyk.com###Tinfo
 ||moderndish.me^
 ||modernmoth.com^
 ||modestblock.com^
+||modesthill.info^
 ||modestrabbit.com^
 ||modularmental.com^
 ||moduletmeowed.cyou^
@@ -32581,6 +32589,7 @@ zzzyk.com###Tinfo
 ||nappieoxbows.com^
 ||nappyattack.com^
 ||nappyneck.com^
+||naqcghaj5w.com^
 ||naqiwjj.icu^
 ||nar17stuqf.com^
 ||naryvz.xyz^
@@ -33864,6 +33873,7 @@ zzzyk.com###Tinfo
 ||playstats.v.duowan.com^
 ||plbs9k.icu^
 ||pleasantalpaca.com^
+||pleasantaspen.info^
 ||pleasantmelon.pro^
 ||pleasantocean.com^
 ||pleasantpony.com^
@@ -34603,6 +34613,7 @@ zzzyk.com###Tinfo
 ||quiet-river-cdn-59.workers.dev^
 ||quiet-slate-cdn-63.workers.dev^
 ||quietknowledge.com^
+||quietlotus.info^
 ||quietlythough.com^
 ||quietnight.info^
 ||quietspoon.biz^
@@ -35125,6 +35136,7 @@ zzzyk.com###Tinfo
 ||rofnjd.icu^
 ||rogerouch.com^
 ||roilauunuk.icu^
+||roilesonuz.icu^
 ||roj7ah16d.com^
 ||roledipocras.com^
 ||rollconnection.com^
@@ -35571,6 +35583,7 @@ zzzyk.com###Tinfo
 ||sdzbcg.com/images/sdfhyl
 ||sdzhongke.cn^
 ||sealbloom.com^
+||sealcoral.info^
 ||sealine.youku.com^
 ||sealotus.info^
 ||sealtravels.com^
@@ -36545,6 +36558,7 @@ zzzyk.com###Tinfo
 ||steadyavenue.me^
 ||steadycoast.biz^
 ||steadycoast.pro^
+||steadycomet.com^
 ||steadycopper.com^
 ||steadycrayon.com^
 ||steadygarden.org^
@@ -38205,6 +38219,7 @@ zzzyk.com###Tinfo
 ||uxnsiyuew.com^
 ||uxtlrah.com^
 ||uxtruz.xyz^
+||uy2453txem.com^
 ||uyf1u0x7.xyz^
 ||uyflu0x7.xyz^
 ||uyfv.cn^
@@ -38773,6 +38788,7 @@ zzzyk.com###Tinfo
 ||waterfall90.top^
 ||waterfallalder.com^
 ||waterfallplain.com^
+||waterfallwave.com^
 ||watersensible.com^
 ||wateryvan.com^
 ||waterywave.com^
@@ -39663,6 +39679,7 @@ zzzyk.com###Tinfo
 ||xmm.wxc.cc^
 ||xmmnsl.com^
 ||xmrc.com.cn/net/info/html/
+||xmsv803b0q.com^
 ||xmxupz.xyz^
 ||xmywlyh.cn^
 ||xn--*.xn--fiqs8s:
@@ -39877,6 +39894,7 @@ zzzyk.com###Tinfo
 ||y40milgijh.com^
 ||y4g8fgj6ra.com^
 ||y55lspa2v6.com^
+||y5ey2l5686.com^
 ||y66xvgo5i.chuimg.com^
 ||y6a7ap3io3.com^
 ||y6p7022ep4.com^
