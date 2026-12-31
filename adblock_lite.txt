@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-31 14:53:22(GMT+8)
-! Total count: 40916
+! Version: 2027-01-01 00:32:05(GMT+8)
+! Total count: 40936
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -2664,6 +2664,7 @@ $websocket,domain=wap.yushuwu.cloud
 /scripts^$subdocument,domain=auto.cz|autorevue.cz|maminka.cz|reflex.cz|blesk.cz|dama.cz|e15.cz|mojezdravi.cz|zeny.cz|zive.cz
 /scrollgg_index.js
 /sda/*$domain=chineseinla.com
+/sdk/ad/request$domain=oflgrjnqr.cc
 /sdk/v1/dd.interstitial.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /sdk/v1/dd.master.spot.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /secretmine_out.js
@@ -21824,6 +21825,7 @@ zzzyk.com###Tinfo
 ||am3ydgq1h.com^
 ||amazingarch.org^
 ||amazingaster.com^
+||amazingbeam.biz^
 ||amazingfork.com^
 ||amazonaws.com.cn/static-documents/marketing/uda_banner_
 ||amazonaws.com/s?z=
@@ -22096,7 +22098,6 @@ zzzyk.com###Tinfo
 ||architectureagreeablecrouch.com^
 ||archswimming.com^
 ||arclet.net^
-||arctoidvolumed.com^
 ||areekwiney.com^
 ||aretteauxil.qpon^
 ||areyoutherenow.com^
@@ -22535,6 +22536,8 @@ zzzyk.com###Tinfo
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
+||balancedradish.biz^
+||balancedradish.org^
 ||balancedradish.pro^
 ||balancedrose.com^
 ||balancedtrail.pro^
@@ -23021,6 +23024,7 @@ zzzyk.com###Tinfo
 ||blog.xuite.net/_public/js/ysmad.js
 ||blogpeak.com^
 ||blogspot.com^*/s1600/drug.gif
+||bloomrock.info^
 ||bloomsend.com^
 ||blossomfx.cn^
 ||blossomrainbow.pro^
@@ -23762,6 +23766,7 @@ zzzyk.com###Tinfo
 ||cbjs.baidu.com^
 ||cboufsrelp.com^
 ||cbqh4uqmzm.com^
+||cbrbbe4dv.com^
 ||cbsi.com.cn/js/mlt.js
 ||cbu01.alicdn.com/img/ibank/2020/714/563/22725365417_967741881.jpg
 ||cbxp9xqbnh.com^
@@ -24415,6 +24420,7 @@ zzzyk.com###Tinfo
 ||colorfulbonsai.com^
 ||colorfulcandle.info^
 ||colorfulpet.com^
+||colorfulrain.pro^
 ||colorfulsunset.com^
 ||coloringisland.com^
 ||coloroptimizer.com^
@@ -25808,6 +25814,7 @@ zzzyk.com###Tinfo
 ||drstickyfingers.com/Webservices/jsParseLinks.aspx$script,third-party
 ||drstickyfingers.com/visitScript/$script,third-party
 ||drudgery89.com^
+||druggepoller.com^
 ||drvsky.com/js/jolimark.gif
 ||drydrum.com^
 ||ds.ruanwengfa.com^
@@ -26154,7 +26161,6 @@ zzzyk.com###Tinfo
 ||eejwvwoo.xyz^
 ||eekcelebrate.com^
 ||eekknightsoon.com^
-||eelpoutsparked.com^
 ||eepw.com.cn/event/action/rightbd/microchip*.js
 ||eepw.com.cn/pub/js/TopFullScreen.js
 ||eers0cy.com^
@@ -26978,6 +26984,7 @@ zzzyk.com###Tinfo
 ||financefear.com^
 ||findingmid.com/session/$domain=billboard.com
 ||findingmid.com^
+||finebagel.com^
 ||finebucket.info^
 ||finecereal.com^
 ||finecomet.biz^
@@ -27466,6 +27473,7 @@ zzzyk.com###Tinfo
 ||gadzooksrudely.com^$script,domain=deadline.com
 ||gadzooksrudely.com^$script,domain=nemzetisport.hu
 ||gadzooksrudely.com^$script,domain=puckpedia.com
+||gagedtipsily.com^
 ||gaggedtetrode.com^
 ||gaglxx.com/5_
 ||gahfinallytame.com^
@@ -27763,6 +27771,7 @@ zzzyk.com###Tinfo
 ||gl0r6d2uyy.com^
 ||gla3sr9r1m.com^
 ||glacier48.top^
+||gladeclover.com^
 ||gladeriver.pro^
 ||gladglen.com^
 ||gladlythattoady.com^
@@ -29237,6 +29246,7 @@ zzzyk.com###Tinfo
 ||i6nnwepgm.com^
 ||i7akpd1.xyz^
 ||i7bqmgn87.com^
+||i7ehpuusw.com^
 ||i7kawpnwhb.com^
 ||i7pnx0t.cn^
 ||i7xkqmhjw.com^
@@ -31098,6 +31108,7 @@ zzzyk.com###Tinfo
 ||leparisien.fr/espace-securise/shield/read-article/*?fingerprint=
 ||leperedverges.rest^
 ||lepidpomps.com^
+||leqeitdrii.icu^
 ||lequipe.fr/v6/js/popinVideo.js$script
 ||lessonsnetwork.com^
 ||lestv1.icu^
@@ -31176,7 +31187,6 @@ zzzyk.com###Tinfo
 ||libraryvalue.com^
 ||licai18.com/henyepweb/
 ||licai18.com/pic/article/*.gif
-||lichtsplaters.com^
 ||lichunxiao.cn^
 ||liebaovip.com^
 ||lien-torrent.com/eticilbup/$image,subdocument,script
@@ -31913,6 +31923,7 @@ zzzyk.com###Tinfo
 ||maturebelt.com^
 ||maturequart.com^
 ||matwbp.iask.sina.com.cn^
+||mauristzendic.click^
 ||mavrtracktor.com^
 ||maxcruisers.com^
 ||maximpetus.com^
@@ -32165,6 +32176,7 @@ zzzyk.com###Tinfo
 ||minixiazai.com/others/all_soft.js
 ||minixiazai.com/statics/js/soft/index.js
 ||miniye.xjts.cn^
+||minkspark.biz^
 ||minorcattle.com^
 ||minuteburst.com^
 ||minutes20.com^
@@ -32272,6 +32284,7 @@ zzzyk.com###Tinfo
 ||modernanise.pro^
 ||moderndish.me^
 ||modernmoth.com^
+||moderntomato.pro^
 ||modestblock.com^
 ||modesthill.info^
 ||modestrabbit.com^
@@ -33009,7 +33022,6 @@ zzzyk.com###Tinfo
 ||nutaku.net^
 ||nutritiousbean.com^
 ||nuucmzuc.com^
-||nuvorel.xyz^
 ||nv0cl4nnq.com^
 ||nvb0nqwjif.com^
 ||nvbrfj.icu^
@@ -34026,6 +34038,7 @@ zzzyk.com###Tinfo
 ||possibleboats.com^
 ||possiblepencil.com^
 ||possumleaf.com^
+||possumocean.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
 ||postserviceuk.com^
@@ -34600,6 +34613,7 @@ zzzyk.com###Tinfo
 ||qsptv.net/tpl/newstyle/js/pv.js
 ||qstzar.cn^
 ||qt4wieces3.com^
+||qtcqacxq.cc^
 ||qtd95fj.online^
 ||qtevriko.com^
 ||qtienly.top^
@@ -35248,7 +35262,6 @@ zzzyk.com###Tinfo
 ||rte.fuoo1.top^
 ||rthijnsymshxxi.com^
 ||rtip4abjv3.com^
-||rtisuitly.com^
 ||rtjmln.xyz^
 ||rtmark.net^
 ||rtsdfw44.com^
@@ -35434,6 +35447,7 @@ zzzyk.com###Tinfo
 ||sales-frontier.com^$3p
 ||salmonearth.com^
 ||salmonfin.com^
+||salmonleaf.pro^
 ||salsacartel.com^
 ||saltsacademy.com^
 ||sam*.baby-kingdom.com^
@@ -35761,7 +35775,6 @@ zzzyk.com###Tinfo
 ||shalakobiarchy.com^
 ||shallowart.com^
 ||shallowblade.com^
-||shameful-farm.com^
 ||shamelesspackage.pro^
 ||shamerain.com^
 ||shampoo54.top^
@@ -36115,6 +36128,7 @@ zzzyk.com###Tinfo
 ||smartmail.cyou^
 ||smartmuchang.com^
 ||smartnextusa.com^
+||smartrecoedge.com^
 ||smashing64.com^
 ||smashquartz.com^
 ||smashshoe.com^
@@ -36350,6 +36364,7 @@ zzzyk.com###Tinfo
 ||sparkbeach.me^
 ||sparkgoal.com^
 ||sparklingshelf.com^
+||sparksea.info^
 ||sparksunset.org^
 ||sparoidgeneal.com^
 ||spathalwayward.com^
@@ -36723,6 +36738,7 @@ zzzyk.com###Tinfo
 ||strongcork.com^
 ||strongercity.com^
 ||stronglark.com^
+||strongpapaya.org^
 ||strongpasta.com^
 ||studycooking.com^
 ||studyingiodineproposal.com^
@@ -36749,6 +36765,7 @@ zzzyk.com###Tinfo
 ||subjectivepoint.com^
 ||subletyoke.com^
 ||sublimequartz.com^
+||subpartproudly.com^
 ||subseaagent.com^
 ||subseacare.com^
 ||subseasecurity.com^
@@ -36909,6 +36926,7 @@ zzzyk.com###Tinfo
 ||synopsis95.com^
 ||synthesizescarecrow.com^
 ||syr66.com.cn^
+||syrinxyank.com^
 ||syseen.com/content/uploadfile/*/hongbao.png
 ||sysin.org/img/promotion-
 ||systemssummit.com^
@@ -39473,6 +39491,7 @@ zzzyk.com###Tinfo
 ||xav*.icu/base/js/other.js
 ||xayjbz.com/static/images/apc.
 ||xazbts.com^
+||xb5lywbfg.com^
 ||xbam7box6.com^
 ||xbiqu5.com/12345678.
 ||xbiqu5.com/12345678.js
@@ -40590,6 +40609,7 @@ zzzyk.com###Tinfo
 ||zglmvz.xyz^
 ||zglww.net/jsnew/pfkf.js
 ||zgm1.com^
+||zgqqdllqu.cc^
 ||zgqsc3shr.com^
 ||zgttfnkcztzpjc.com^
 ||zgtwzq.xyz^
