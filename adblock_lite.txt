@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2026-12-31 06:15:35(GMT+8)
-! Total count: 40906
+! Version: 2026-12-31 14:53:22(GMT+8)
+! Total count: 40916
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -22813,6 +22813,7 @@ zzzyk.com###Tinfo
 ||bespokesandals.com^
 ||bestangle.me^
 ||bestangle.pro^
+||bestborder.biz^
 ||bestboundary.com^
 ||bestdahlia.com^
 ||beste1.icu^
@@ -24923,6 +24924,7 @@ zzzyk.com###Tinfo
 ||cyclingweekly.com^$csp=script-src-attr 'none'
 ||cyclonebamboo.com^
 ||cyclonebreeze.me^
+||cyclonecactus.com^
 ||cycloneforest.info^
 ||cyclonesand.com^
 ||cyclopsdial.com^
@@ -25494,6 +25496,7 @@ zzzyk.com###Tinfo
 ||diouidlf98.com^
 ||diouy9cvtx.xyz^
 ||diplomahawaii.com^
+||directory88.com^
 ||direfuldesk.com^
 ||dirgesimious.com^
 ||dirtstyle.tv/img/adblock.jpg
@@ -31089,6 +31092,7 @@ zzzyk.com###Tinfo
 ||lenovo.com.cn/cms/2018-07-20/201807201014498251793.png
 ||lenovo.com.cn/lenovo/bid?clientType=
 ||lensdump.com/i/*.gif$badfilter
+||leopardbirch.com^
 ||leopardmoss.com^
 ||leotard54.com^
 ||leparisien.fr/espace-securise/shield/read-article/*?fingerprint=
@@ -32078,6 +32082,7 @@ zzzyk.com###Tinfo
 ||mg.zgcqxjzny.cn^
 ||mg0pfou5o.com^
 ||mg21.com/wp-content/uploads/ad/
+||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mgivkqk.cn^
 ||mgky6yjwq.com^
@@ -35150,6 +35155,7 @@ zzzyk.com###Tinfo
 ||roamersitemise.com^
 ||roamhousing.com^
 ||robinorchid.com^
+||robinspring.com^
 ||robotgarages.com^
 ||robustbass.com^
 ||robustbike.mobi^
@@ -36205,6 +36211,7 @@ zzzyk.com###Tinfo
 ||soft.mumayi.net/images/download.gif
 ||soft.mumayi.net/js/
 ||soft4fun.net/wp-content/themes/arthemia/js/common_footer_min.js
+||softazalea.com^
 ||softbrass.com^
 ||softlyacrossany.com^
 ||softlyextremely.com^
@@ -36388,6 +36395,7 @@ zzzyk.com###Tinfo
 ||spl.ztvx8.com^$3p
 ||splendidanise.com^
 ||splendidaspen.com^
+||splendidcello.info^
 ||splendidlinen.com^
 ||splendidraven.org^
 ||splendidstone.com^
@@ -39455,6 +39463,7 @@ zzzyk.com###Tinfo
 ||x8s007rgs.com^
 ||x8wyxfxul.com^
 ||x94pjnejo.com^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||xahycw.com^
 ||xajlxv.icu^
@@ -39679,6 +39688,7 @@ zzzyk.com###Tinfo
 ||xkbinj.xyz^
 ||xkblzuz.com^
 ||xkcxh.com^
+||xkfrhal.com^
 ||xkmwxwy.cn^
 ||xkp30u4pxh.com^
 ||xkqit.com^
