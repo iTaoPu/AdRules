@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2027-01-01 00:32:05(GMT+8)
-! Total count: 40936
+! Version: 2027-01-01 15:17:37(GMT+8)
+! Total count: 40959
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -19349,6 +19349,7 @@ zzzyk.com###Tinfo
 ||141.105.69.88/eticilbup/$image,subdocument,script
 ||141h.com/data/attachment/noblock/cf/
 ||148a0hqnen.com^
+||151hu9et2.com^
 ||151xrobgqz.com^
 ||154.22.214.2^
 ||154.7.80.158^
@@ -22050,6 +22051,7 @@ zzzyk.com###Tinfo
 ||apk-01.oss-cn-beijing.aliyuncs.com/dp/
 ||apk.qqvv88.com^
 ||apk.tw/static/js/showpic.js
+||apkmotzux.com^
 ||apmcx60sm5.com^
 ||app-g.39.net/NNN/
 ||app-measurement.com^
@@ -22290,6 +22292,7 @@ zzzyk.com###Tinfo
 ||awcecrod.com^
 ||awdc6.com^
 ||awej1m7rwu.com^
+||awesomeagate.pro^
 ||awesomedahlia.com^
 ||awesomegarden.mobi^
 ||awesomemusic.org^
@@ -23354,6 +23357,7 @@ zzzyk.com###Tinfo
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
 ||bubblyharbor.com^
+||bubblymouse.com^
 ||bubblynest.biz^
 ||bubblynest.info^
 ||bubblynest.mobi^
@@ -24569,6 +24573,7 @@ zzzyk.com###Tinfo
 ||controlcola.com^
 ||controlhall.com^
 ||controlswim.com^
+||convenient74.com^
 ||convergent16.top^
 ||convertbatch.com^
 ||cooingcoal.com^
@@ -24633,6 +24638,7 @@ zzzyk.com###Tinfo
 ||cosecant36.com^
 ||cosiskkm.com^
 ||cosmicsculptor.com^
+||cosmosdawn.org^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
 ||cosmosstorm.mobi^
@@ -25300,6 +25306,7 @@ zzzyk.com###Tinfo
 ||defeatedbadge.com^
 ||defectstratic.com^
 ||defensevest.com^
+||defmsixrof.icu^
 ||defrostgauntlet.com^
 ||degeneratebasket.com^
 ||degjidp.icu^
@@ -26606,6 +26613,7 @@ zzzyk.com###Tinfo
 ||excidesparers.com^
 ||excitedazalea.com^
 ||excitedcanoe.com^
+||excitedcello.pro^
 ||excitedfarm.com^
 ||excitedloaf.com^
 ||excitedriver.pro^
@@ -26710,6 +26718,7 @@ zzzyk.com###Tinfo
 ||fableport.quest^
 ||fabricforrel.com^
 ||fabster.com/autoplay.mp4^$domain=aupetitparieur.com|meilleurpronostic.fr
+||fabulousbasket.com^
 ||fabulousbooking.com^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
@@ -27099,6 +27108,7 @@ zzzyk.com###Tinfo
 ||flystranger.com^
 ||flyzy2005.com/wp-content/*/bandwagonhost-top.
 ||fm086.com/Plugins/search
+||fmcyjkx.com^
 ||fmgmh.com/template/wap/default/js/lunbo.js
 ||fmhua.com/template/*/images/g_js/*.html
 ||fmkipgm.icu^
@@ -27398,6 +27408,7 @@ zzzyk.com###Tinfo
 ||fxjs.2541.com^
 ||fxnmjb.xyz^
 ||fxsc6.net/js/
+||fxuota966.com^
 ||fxxrllt.com^
 ||fxxz.com/skin/know/all.js
 ||fy14.cn^
@@ -28000,6 +28011,7 @@ zzzyk.com###Tinfo
 ||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
+||gratefullime.info^
 ||gratefulmeadow.info^
 ||gratefulpencil.com^
 ||gravitygive.com^
@@ -30600,6 +30612,8 @@ zzzyk.com###Tinfo
 ||ked61ojxow.com^
 ||kedbowing.cyou^
 ||keenalto.com^
+||keencocoa.mobi^
+||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
 ||keenporch.org^
@@ -31782,6 +31796,7 @@ zzzyk.com###Tinfo
 ||maggielimper.com^
 ||magicalanswer.com^
 ||magicalblouse.com^
+||magicalbonnet.pro^
 ||magicalcarrot.com^
 ||magicalcocoa.com^
 ||magicalfern.info^
@@ -32816,6 +32831,7 @@ zzzyk.com###Tinfo
 ||nhnehvef.icu^
 ||nhpwwd.cn^
 ||nhscv.cn^
+||nhu33dnzd.com^
 ||nhuk707eex.com^
 ||nhwqjyn.icu^
 ||nhyvhmvw.com^
@@ -33050,6 +33066,7 @@ zzzyk.com###Tinfo
 ||nyaa.*/static/js/ccheck.js
 ||nychinaren.com/houbei/
 ||nyfmjnegeupjxu.com^
+||nymyxtd.com^
 ||nyv388w6lc.com^
 ||nyvgbt.xyz^
 ||nz04com.com/aabdd/
@@ -34037,6 +34054,8 @@ zzzyk.com###Tinfo
 ||positivepond.com^
 ||possibleboats.com^
 ||possiblepencil.com^
+||possumcloud.pro^
+||possumheath.com^
 ||possumleaf.com^
 ||possumocean.com^
 ||poster.weather.com.cn^
@@ -35228,6 +35247,7 @@ zzzyk.com###Tinfo
 ||rppihz.xyz^
 ||rpvkpz.icu^
 ||rpyor0k.xyz^
+||rqauqnr.com^
 ||rqilioakof.icu^
 ||rqq.co/Webservices/jsParseLinks.aspx$script,third-party
 ||rqq.co/visitScript/$script,third-party
@@ -35950,6 +35970,7 @@ zzzyk.com###Tinfo
 ||similm.xyz^
 ||simiyue2.com^
 ||simpleaura.mobi^
+||simpleflax.com^
 ||simplenaming.com^
 ||simplesafari.com^
 ||simplesidewalk.com^
@@ -36694,6 +36715,7 @@ zzzyk.com###Tinfo
 ||stonechin.com^
 ||stonepeak.me^
 ||stonepole.com^
+||stonetrail.pro^
 ||stonewillow.biz^
 ||stoodhiplike.com^
 ||stoothchapon.com^
@@ -37425,6 +37447,7 @@ zzzyk.com###Tinfo
 ||tkpenntaispfdm.com^
 ||tkqwurl.icu^
 ||tkvfayv59.com^
+||tkwb4poq9.com^
 ||tl86tv.com/52
 ||tl9q49ffi.com^
 ||tlanyan.pp.ua/wp-content/uploads/meomiao.png
