@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2027-01-02 14:48:16(GMT+8)
-! Total count: 41003
+! Version: 2027-01-02 23:31:32(GMT+8)
+! Total count: 41018
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -22176,6 +22176,7 @@ zzzyk.com###Tinfo
 ||asterdrizzle.org^
 ||astermountain.com^
 ||asterrainstorm.info^
+||asterrainstorm.pro^
 ||asterspace.biz^
 ||asterspace.pro^
 ||astonishingfood.com^
@@ -23110,6 +23111,7 @@ zzzyk.com###Tinfo
 ||boilingcredit.com^
 ||boilingmadsoup.com^
 ||bolasarpen.com^
+||boldbanjo.info^
 ||boldbanjo.pro^
 ||boldbars.com^
 ||boldbird.info^
@@ -23178,6 +23180,7 @@ zzzyk.com###Tinfo
 ||bouncymango.com^
 ||bouncyproperty.com^
 ||bouncyridge.com^
+||bouncywater.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
 ||boundlessbrake.com^
@@ -24889,6 +24892,7 @@ zzzyk.com###Tinfo
 ||curiousjeans.com^
 ||curiouskayak.com^
 ||curiousmetal.com^
+||curioussphere.pro^
 ||curioussuccess.com^
 ||curl.islandglade.biz^
 ||curlycannon.com^
@@ -26060,6 +26064,7 @@ zzzyk.com###Tinfo
 ||earnbaht.com^
 ||eartabunseely.com^
 ||earthlybuzz.com^
+||earthsnowflake.info^
 ||earthups.com^
 ||earthyfarm.com^
 ||easingraphany.com^
@@ -26195,6 +26200,7 @@ zzzyk.com###Tinfo
 ||efficientfrog.com^
 ||efficientkiwi.com^
 ||efficientlilac.com^
+||efficientpalm.info^
 ||efficientsugar.com^
 ||efficientwing.com^
 ||effulgentnook.com^
@@ -26788,6 +26794,7 @@ zzzyk.com###Tinfo
 ||famineshilling.com^
 ||famorlymal.com^
 ||famousazalea.com^
+||famouspeach.info^
 ||famousrabbit.com^
 ||fancierregula.com^
 ||fancyactivity.com^
@@ -29451,6 +29458,7 @@ zzzyk.com###Tinfo
 ||ijgocb.cn^
 ||ijinshan.com/images/gk/game
 ||ijkmafsf.xyz^
+||ik01duhp02.com^
 ||ik123.com/js/dd.js
 ||ikafan.com/js/novel.js
 ||ikafan.com/upload/image/iqiyi_
@@ -30642,6 +30650,7 @@ zzzyk.com###Tinfo
 ||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
+||keenpear.com^
 ||keenporch.org^
 ||keenquill.com^
 ||keenriver.me^
@@ -34079,6 +34088,7 @@ zzzyk.com###Tinfo
 ||positivebonnet.info^
 ||positivebonnet.org^
 ||positivebrook.com^
+||positivebucket.info^
 ||positivecello.com^
 ||positivefarm.me^
 ||positivehill.org^
@@ -34091,6 +34101,7 @@ zzzyk.com###Tinfo
 ||possumheath.com^
 ||possumleaf.com^
 ||possumocean.com^
+||possumpeak.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
 ||postserviceuk.com^
@@ -37384,6 +37395,7 @@ zzzyk.com###Tinfo
 ||ticklesign.com^
 ||tide-marble-cdn-66.workers.dev^
 ||tidybike.com^
+||tidybubble.com^
 ||tidycamel.com^
 ||tidycork.com^
 ||tidymitten.com^
@@ -37967,6 +37979,7 @@ zzzyk.com###Tinfo
 ||u16d4beu5.com^
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
+||u1s5lj1fj2.com^
 ||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
@@ -39490,6 +39503,7 @@ zzzyk.com###Tinfo
 ||wxddid.cn^
 ||wxdqgmr.cn^
 ||wxfdmri.xyz^
+||wxgjplyvmj.com^
 ||wxikfd89f.com^
 ||wxl0gfw.icu^
 ||wxy9b202h.com^
@@ -40971,6 +40985,7 @@ zzzyk.com###Tinfo
 ||zzpzero.com^
 ||zzqrr.com^
 ||zzrjdp.xyz^
+||zzs0m102e2.com^
 ||zzsky.com/images/a_d_
 ||zztongyun.com/static/js/sh.
 ||zztongyun.com/static/js/sh.min.js
