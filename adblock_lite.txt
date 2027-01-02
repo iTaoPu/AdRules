@@ -7,8 +7,8 @@
 ! Description: Streamlined Version. Optimized for browsers and low-memory mobile devices.
 ! License: Inherits upstream licenses (GPL-3.0, CC BY-SA 4.0, etc.)
 ! ------------------------------------
-! Version: 2027-01-02 00:49:36(GMT+8)
-! Total count: 40978
+! Version: 2027-01-02 14:48:16(GMT+8)
+! Total count: 41003
 ###ADtip
 ###AdBlockDialog
 ###ChapterView > .slide-baidu
@@ -12372,7 +12372,9 @@ kdnet.net##.c_spread
 kdnet.net##.download-bar
 kdnet.net##a[href*=".tmall.com/?spm="] > img
 kdocs.cn##.business-list-wrap
+kdslife.com##.game-zone-ad
 kdslife.com##.header-swiper
+kdslife.com##.sb-header-banner
 kdslife.com,pchome.net##.weixin
 ke.com##.app-down
 ke.com##.app_content
@@ -12700,6 +12702,9 @@ lenovo.com.cn##div[id^="ad_bd_"] + .ad-mark
 lenta.ru#$#prevent-listener scroll window.history.pushState
 leo.org##div.floatRight.p.tf1
 lephoceen.fr##div[class*="ad_ad__"]
+lequipe.fr#@#.ad-slot
+lequipe.fr#@#.ad-unit:not(.textads)
+lequipe.fr#@#.ad-wrapper
 lesbian8.com#$#hide-if-matches-xpath './/div[contains(@class,"pignr")]/div[@style][contains(text(),"Advertisement")]/parent::div/ancestor::div[contains(@class,"sponsor") or contains(@class,"table")][1]'; hide-if-matches-xpath './/span[contains(text(),"Ad")]/ancestor::div[contains(@class,"pignr")][1]';
 letsjerk.tv#?#div[class*="widget_text"]:-abp-has(>div:-abp-contains(Advertisement))
 letsplay.tw##.entry-content > div[style="min-width: 300px; min-height:300px;"]
@@ -17569,14 +17574,14 @@ view.inews.qq.com##div[class^="normal_buttonWrap"]
 view.inews.qq.com##div[class^="slider-top-bar_newSliderWrapper"]
 view.inews.qq.com##div[class^="slider-top-bar_sliderWrapper"]
 view.inews.qq.com#?#div[class^="_"]:-abp-has(>div[data-action-id]>div>.react-swipeable-view-container)
-vikacg.cc,vikacg.com##a.w-full[data-ad-index]
 vikacg.com##+js(json-prune, data.item data.ads)
 vikacg.com##+js(no-window-open-if, !/external)
 vikacg.com##.arco-carousel
 vikacg.com##.contents:has(> a[class="w-full"][href^="http"][target="_blank"] > img[src*="/assets/moonlight/"])
-vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
 vikacg.com##a[href^="https://acg01.com/]"]
-vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##a.w-full[data-ad-index]
+vikacg.work,vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
 ville-ideale.com###antyp
 ville-ideale.com###enc
 ville-ideale.com###espace
@@ -19381,6 +19386,7 @@ zzzyk.com###Tinfo
 ||169v9l59i.com^
 ||16m.cc^$3p
 ||16mzw9gff.com^
+||16semiaoym.com^
 ||16sucai.com/ads/
 ||16sucai.com/images/*0
 ||16xxq8lb4g.com^
@@ -20008,6 +20014,7 @@ zzzyk.com###Tinfo
 ||4ad9bqnjb.com^
 ||4ae8xsq18s.com^
 ||4asfgyx.com^
+||4bok1v7uyl.com^
 ||4br824ktty.com^
 ||4c0wa2ml2f.com^
 ||4cxup4kp3c.com^
@@ -20204,6 +20211,7 @@ zzzyk.com###Tinfo
 ||5588.tv/js/piaofuImg.js
 ||55kp.app/aini.
 ||55nw8b63i.com^
+||55rkctdqnl.com^
 ||55sky.com/js/diecuo/
 ||55zzz.cn^
 ||56ads.com/js/main.js
@@ -21686,6 +21694,7 @@ zzzyk.com###Tinfo
 ||alemu4s.com^
 ||alertbread.me^
 ||alertcitrus.com^
+||alertdish.com^
 ||alertkayak.com^
 ||alertpearl.com^
 ||alexa.cn/upfile/images/
@@ -22827,6 +22836,7 @@ zzzyk.com###Tinfo
 ||betowelumph.com^
 ||betterbonnet.pro^
 ||betterbonnet.tech^
+||betterbrass.mobi^
 ||betteredu.net/js/pop_tuiguang_
 ||betterlion.org^
 ||betterviolet.org^
@@ -23100,6 +23110,7 @@ zzzyk.com###Tinfo
 ||boilingcredit.com^
 ||boilingmadsoup.com^
 ||bolasarpen.com^
+||boldbanjo.pro^
 ||boldbars.com^
 ||boldbird.info^
 ||boldflax.com^
@@ -25744,6 +25755,7 @@ zzzyk.com###Tinfo
 ||douyucdn.cn/front-publish/live-master/js/room/IconCardAd_
 ||douyucdn.cn/japi/sign/web/getinfo
 ||doveridge.biz^
+||dovespace.info^
 ||doviz.com$csp=script-src-attr 'none'
 ||down.admin5.com/z/
 ||downhot.com/Res/js/arc.js
@@ -26762,6 +26774,7 @@ zzzyk.com###Tinfo
 ||falconcave.com^
 ||falcondrizzle.mobi^
 ||falconnight.com^
+||falconocean.mobi^
 ||fallaciousfifth.com^
 ||fallingshoals.com^
 ||faloo.com/ou/site/
@@ -26784,6 +26797,7 @@ zzzyk.com###Tinfo
 ||fancycolorlist.net^
 ||fancydsp.com^
 ||fancydune.com^
+||fancyhelmet.com^
 ||fancyotter.info^
 ||fancyotter.me^
 ||fancyriver.me^
@@ -26990,6 +27004,7 @@ zzzyk.com###Tinfo
 ||finallymidwife.com^
 ||finallymidwife.com^$domain=kuruma-news.jp
 ||financefear.com^
+||finchdrizzle.com^
 ||findingmid.com/session/$domain=billboard.com
 ||findingmid.com^
 ||finebagel.com^
@@ -27071,6 +27086,7 @@ zzzyk.com###Tinfo
 ||flash.mycar168.com/data/js/
 ||flashtexting.com^
 ||flaxalder.com^
+||flaxcreek.pro^
 ||flaxstar.mobi^
 ||flaxstar.pro^
 ||fldlxx.icu^
@@ -27824,6 +27840,7 @@ zzzyk.com###Tinfo
 ||gloriouscottage.com^
 ||gloriousdenim.pro^
 ||gloriousfarm.com^
+||gloriousisland.info^
 ||glowingbasket.com^
 ||glowingcrayon.com^
 ||glowinghoney.mobi^
@@ -28500,6 +28517,7 @@ zzzyk.com###Tinfo
 ||hbqabbg.cn^
 ||hbrmickt.com^
 ||hbv.tobeacon.cn^
+||hbx1hkoqfd.com^
 ||hbxhnqj.cn^
 ||hbzhenquan.cn^
 ||hbzjht.com^$3p
@@ -30953,6 +30971,7 @@ zzzyk.com###Tinfo
 ||l3j3glzp6g.com^
 ||l3r6p0d5.com^
 ||l4efwdtg.icu^
+||l4h6qk1xku.com^
 ||l4otxc.com^
 ||l5pv793tm.com^
 ||l6906qxga.com^
@@ -35368,6 +35387,7 @@ zzzyk.com###Tinfo
 ||rxdvrdd7t.com^
 ||rxglmys.icu^
 ||rxi8jcy0aq.com^
+||rxlgipcdhx.com^
 ||rxlidz.ink^
 ||rxyggrq.cn^
 ||rxys.cn^
@@ -35446,6 +35466,7 @@ zzzyk.com###Tinfo
 ||s6cfki4v4.com^
 ||s6ctxsmoaj.com^
 ||s6in.cc^
+||s6jjsr6ou4.com^
 ||s6ujh3ynv.com^
 ||s7jkxkm72.com^
 ||s7tu.com/images/*.gif
@@ -38444,6 +38465,7 @@ zzzyk.com###Tinfo
 ||vector26060.com^
 ||vegetation67.com^
 ||vegmiedd.com^
+||vehhceqruj.icu^
 ||vel7.xyz^
 ||veldpj.icu^
 ||velocity30.com^
@@ -38664,6 +38686,7 @@ zzzyk.com###Tinfo
 ||volcano93.top^
 ||volceapplog.com^
 ||volgreal.com^
+||volleyball23.com^
 ||volleyball32.com^
 ||vophiptv.com^
 ||voraciousgrip.com^
@@ -40044,6 +40067,7 @@ zzzyk.com###Tinfo
 ||yaozh.com/Public/js/widget/dbAdDownload.
 ||yaqurc.com^
 ||yarcokme.com^
+||yarrowtrail.com^
 ||yasg114.com^
 ||yatemy.cn^
 ||yawnfulharpa.com^
@@ -40864,6 +40888,7 @@ zzzyk.com###Tinfo
 ||zrkeirapi.com^
 ||zrljzgs.xyz^
 ||zrosq6dsha.com^
+||zrvdweb.com^
 ||zrz0c0sh7e.com^
 ||zs68h9vow.com^
 ||zsdrjjcqutdnja.com^
